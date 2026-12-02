@@ -1,0 +1,1121 @@
+00:00:00,000 --> 00:00:06,300 [Speaker 0]
+I don't know. He's-- He, he may be tied up, so I'm not sure what he's doing. But let's go ahead and, let's go ahead and get started. 
+
+00:00:06,800 --> 00:00:59,520 [Speaker 1]
+All right. So Ranger, I'm on a call with Greg Phillips of CoverMe, and we are discussing, uh, the possibilities of how Rehinge and CoverMe could work together, uh, to help him rethink, uh, his product as, uh, CoverMe goes to market within the changed market landscape, and most likely re-architect the product, um, to be, um, to take advantage of the agentic technologies that, um, everybody is kind of shifting to today, and to make sure that any investment that Greg and the CoverMe team put into the product is gonna be something that's going to, to last, um, for the next wave of technology. Uh, Greg, do you have anything you'd like to add for Ranger, who will be working- 
+
+00:00:59,600 --> 00:00:59,860 [Speaker 0]
+No 
+
+00:00:59,860 --> 00:01:02,940 [Speaker 1]
+... on, on your accounts, uh, right after the call starts? 
+
+00:01:03,420 --> 00:01:32,340 [Speaker 0]
+Well, I'll just give just a tiny bit of background on it. We started, um... I did my first project, um, using risk scoring, uh, in health and human services when I was doing global outs-- I was the busi-- head of business development for global outsourcing at Deloitte. And we had taken some tech that a company called HOPS International, um, had built, um, that really was, was applying, um, 
+
+00:01:33,520 --> 00:02:41,140 [Speaker 0]
+uh, algor- algorithmic risk scoring, uh, using an artificial neural net, um, to, to identify potentially problematic, uh, healthcare cases, bad billing, et cetera, et cetera. So this was in 1996, I think. Um, and then, uh, we launched, uh, when I, I went to work in Texas for Health and Human and kind of did it there, but applied all of the same tech, uh, to health and hu-- uh, to eligibility in the Health and Human Services Commission, and then took that tech in January of 2006 and launched my own operation, at the time called AutoGov. Uh, we then did-- went through a couple of name changes and ended up as CoverMe Services, um, but still doing the same thing. We, we were doing it in Medicaid from 2006 to 2010. Uh, then we expanded it to include, um, uh, long-term care and post-acute in 2010. And then we added, um, uh, 
+
+00:02:42,160 --> 00:04:36,200 [Speaker 0]
+acute care hospitals and doing eligibility work, um, and risk-based eligibility work for them in 2015. Um, COVID really took a bite out of us, and then the move to agentic, um, um, capabilities, um, uh, just sort of left our SaaS product kind of in, in the dust. Um, and, and we used to always sell it as, you know, we gather a little bit of information from, from a patient. Um, we would acquire some information, say LexisNexis, maybe an insurance verification tool. Um, we would pass it through a, a gate of sorts, an algorithmic gate that said, "Okay, this is risky," or, "This is not so risky." The not so risky ones were taken down a much more clear path or clean path down to a marketplace. Um, and I'll come back to that. The, the more risky cases or the cases where, you know, we found something in the data we acquired, uh, we would take that patient or that, that family through a much more rigorous process of defining their, their, uh, modified adjusted gross income and really, really digging into the household construction and, um, before coming to a, a decision. We scored all of those cases, and we called them scores. Um, we've done 43 million of those over the years, um, and they range zero-- Zero's bad, 100's good. Um, we broke it into color zones. Uh, 40-- 0 to 40 was red, 41 to 70 was yellow, and, uh, 71 to 100 was, um, 
+
+00:04:37,580 --> 00:07:23,720 [Speaker 0]
+was, um, green. And then we worked with our individual clients to come up with what they were comfortable with. So an acute care fac-- or excuse me, a post-acute facility, uh, might be trying to bring somebody in for a, uh, to, to a Medicaid bed. And then what we would do is we'd pass them through all of that and then make a, uh, the, the-- We'd work with the facility to decide what they wanted to do. So most of them wanted to do something like, um, in-- if it was in the green, they were going to admit them. If it was yellow, it might require some additional work, maybe gather some additional information from the family. In red, they would just decline, decline them because we would give those answers after the interview, which lasted four or five minutes. Um, we would give them the answer in real time. So it allowed a post-acute facility to make a, a very faithful decision, Medicaid, for the green ones or the red ones very quickly. Now, the yellow ones, we'd, again, we'd add a little bit more information to it and then, uh, drop that score. It was a dynamic score, so as they added information, the score would change. Um, the average first score for all of our products, uh, whether it be food stamps or, or child welfare or all of these healthcare things, was about 57 or 58. And so most cases needed, needed new information or needed more information or maybe some additional calculation or, or value. And then- And so offering that as a SaaS-based product, we were selling it, depending on what it was we were selling, we might sell it to a post-acute facility for one, one building for 750 dollars a month, um, ranging all the way up to, um, 25, 30, even 50,000 dollars a month for a, a, an acute care teaching hospital with, you know, 750 to 1,000 beds. So, so that was kind of the price range. What, what, what really killed us was when COVID hit, um, all of those people doing those interviews in the hospital went home, and so they were doing them all by phone. And so the need for us to kind of be in that hospital with, you know, them using our p- they, they were able to mostly take it home, but a lot of them couldn't figure out how to do that. Uh, there was a lot of, um, HIPAA-related concerns about transmitting that kind of data over the phone lines and then putting it into our app and then back to their system, and there was just a lot of problems with it, and, and everything began to unravel. 
+
+00:07:25,500 --> 00:08:36,760 [Speaker 0]
+Once that unraveling happened, at the same time, sort of we, we started finding our way into this, this more agentic world that ended up, you know, everything I just described could be, you know, mostly done by a, you know, a voice agent or, or, or just an app, uh, in, in, in real time, um, you know, without, without having to have a human being involved or the UI or, or anything else. So that's what killed us, Jim, and that's where we are. The great news is everything that I just described, um, you know, almost everything I just described could be done by a, a set of agents. And that's what I'm so excited about now, is that we not only can gain help from, from a, a business development perspective, sales and marketing perspective, but we can also actually do the work with the age- with the agents involved, trim the price way back, make it more affordable for, you know, rural hospitals and, and states and everybody else that's still doing this stuff. But this is a, a, uh, uh, I've, 
+
+00:08:37,940 --> 00:09:03,100 [Speaker 0]
+I've said to our team that I don't think there's ever been a better time with all of the stuff coming out of DC about fraud control and et cetera, et cetera. There's not been a better time to have this, and there has not been a better time to be transitioning from a SaaS-based organization to a more, more, uh, agent-based organization. Longer than you bargained for, but that's, that's the story. 
+
+00:09:04,240 --> 00:11:10,560 [Speaker 1]
+That's great, Greg. I appreciate it. And Ranger loves lengthy, um, text, voice, um, descriptions. So, uh, he's got the ability-- He doesn't get tired, and he's got the ability to process all of it, so the more the merrier. Um, we've also got John David Phillips on the call. John David, welcome. We are recording this so that Ranger can process, um, the discussions that we have in the meeting. So he is better, faster, and cheaper than me doing it by hand and typing it up, and allows us, uh, if we continue moving forward, to actually produce the work that we discuss on the call. Um, Greg, I'm sharing my screen, and I'm showing you again this internal document about what we've done here at Rehinge with Ranger over the last year and a half. And I would agree with you, dropping the agents, building agents that are designed to do specific things for your product and your market and inserting them between your data layer and your user has been a complete game-changer for us. And from my view, like I talked about in our call last week, I believe this is the massive SaaS dis- disruptor. Um, I believe, you know, the stock market realized that about six months ago when we had the SaaS-pocalypse, and now you got public SaaS companies that are reporting earnings, they're beating earnings estimates, and their stock's losing 25% because they're moving down to, and this is just current market conditions, but some of these things are trading at 1 to 3X revenue. The reason why is investors are terrified of old-school SaaS siloed products that are simply a set of hand-coded workflows that human engineers created, attached to a database that require an individual person per seat to log in and do stuff. And what we're seeing now in a lot of industries, uh, the technology is available now wherein the agent can produce... 
+
+00:11:11,980 --> 00:12:53,428 [Speaker 1]
+If the agent is programmed and, and works with the client, then you could end up having your interface here is the agent, and the human works with the agent that's attached to your data, and the agent can produce the intelligence and the output, whether it goes to a human, whether it goes to another computer system or database, or whether it goes to another agent, and it can choose the output style on the fly. So the thinking is, and I think we validated it here, so I am a believer in this, is that the UI is going away in lots of different SaaS products. It won't be all of them. There's some of them that are very structured and compliant, and you're just not going to be able to afford, you know, if an agent is 98% accurate, there are some use cases where that's not good enough, so you're gonna have to use the same standard flows and technology. But for most of these, a lot to, to most of these other use cases, um, building agents... ... that have job descriptions, have memory, have access to tools, have access to your data, and can interface with your user, whether it's another agent, human, or a computer system, is the future, and we've been validating that with our product. So Greg, I think the, the idea of, and what I want to talk through today, is kind of our kind of analysis on how we could start working together with you to moving your vision forward on CoverMe and applying what we have here with Rehinged and Ranger. Um, and what we found is by 
+
+00:12:54,508 --> 00:13:40,108 [Speaker 1]
+having our agent, Ranger knows our product and knows our user, I made that decision not to create separate agents. I decided that it would be better to have one agent that really knows, knows the product and knows the user and knows what the users are doing, because ultimately, that's the best way to get product market fit as opposed to having separate siloed teams. So, um, we made that decision, and that decision might be the one that you want to make as well. Because if you re-architect CoverMe into an agentic system and your agents know all your data and know how it's delivered to your market, then your agent should also know your market really well. And so that- 
+
+00:13:40,148 --> 00:13:58,448 [Speaker 0]
+Jim, do you-- At, at that point then, like, what, what would we need to do? Would we need to give, um, give the agent the code base? Do we give them all of our old data, both? Um, summaries of things? What's the, 
+
+00:13:59,748 --> 00:14:04,448 [Speaker 0]
+what, what, what's the base from which the, the build begins? 
+
+00:14:05,568 --> 00:14:15,608 [Speaker 1]
+Uh, it's a great question. There's not a clear answer. The good news is re-architecting an existing product is better than building a new one from scratch. 
+
+00:14:16,328 --> 00:14:16,368 [Speaker 0]
+Okay. 
+
+00:14:16,368 --> 00:14:21,588 [Speaker 1]
+Why? Because the agents are really good at reading a GitHub repository and a code base. 
+
+00:14:22,128 --> 00:14:22,368 [Speaker 0]
+Okay. 
+
+00:14:22,488 --> 00:14:33,428 [Speaker 1]
+So instead of having the engineers have to re-- you know, at, at, at all the top engineering companies now, the, the engineers, 85% of their time is AI-generated code. 
+
+00:14:34,008 --> 00:14:34,028 [Speaker 0]
+Okay. 
+
+00:14:34,028 --> 00:15:11,288 [Speaker 1]
+They're deciding what code to generate, and they're deciding, um, and then they're going in and applying the human touch. You know, AI is still not good at security. So I build prototypes. I'm going to show you something just so you can understand the speed of it. Uh, the biggest question is, in the engagement proposal that I've got here is, we have no idea from a technical perspective, have no idea what you have, how much data, what your ar- what your stack is, what's involved there. And so that is, you know, somebody has to analyze all that. 
+
+00:15:11,748 --> 00:15:12,208 [Speaker 0]
+Sure. 
+
+00:15:12,348 --> 00:15:17,228 [Speaker 1]
+Um, what most forward companies are doing is you have the agent analyze it. And so- 
+
+00:15:17,248 --> 00:15:24,988 [Speaker 0]
+Well, we've got, we've got gobs and gobs and gobs of data. Um, we have, uh, we were getting, um, 
+
+00:15:26,808 --> 00:15:34,428 [Speaker 0]
+for example, one of our, one of our product sets was something called RetroCheck, which was everything we did on the front end, except on the back end. 
+
+00:15:34,848 --> 00:15:34,928 [Speaker 1]
+Mm-hmm. 
+
+00:15:34,988 --> 00:15:42,608 [Speaker 0]
+Um, and we were doing, uh, before COVID, we were doing 17,000 cases a week- 
+
+00:15:43,528 --> 00:15:43,808 [Speaker 1]
+Mm-hmm 
+
+00:15:43,808 --> 00:16:20,248 [Speaker 0]
+... um, there. So we have gobs and gobs and gobs of data. Um, now, I, I probably want to trim that back a little bit and kind of give some, you know, big representative chunks of it, uh, just because, I mean, once you get to-- you, you start almost overtraining it if you, if you start using too, too much, too much of this type of data. It loses-- We've learned that it's lost its track over the years just on the scoring side. But we have all of it available, all 43 million cases available. Um, and we have, um, um, 
+
+00:16:22,308 --> 00:16:41,868 [Speaker 0]
+I can't remember how many lines of code was in the main app, but all of that is very well organized. Um, we also have access to, um, Confluence, our Confluence, um, um, uh, repository for documentation, um, as well as, um, 
+
+00:16:43,188 --> 00:16:43,428 [Speaker 0]
+uh, 
+
+00:16:45,528 --> 00:16:51,988 [Speaker 0]
+all of our bug, bug running and bug testing stuff. So we, we have really everything. Um, and- 
+
+00:16:52,008 --> 00:16:53,448 [Speaker 1]
+How much of your staff do you- 
+
+00:16:53,448 --> 00:16:58,688 [Speaker 0]
+Avi, Avi's, Avi's coming back to work with us too, so, so we're going to have Avi back to help with all of this. 
+
+00:16:58,948 --> 00:17:05,508 [Speaker 1]
+Oh, awesome. How-- I don't mean to put you on the spot with technical questions, but how much of your staff do you know off the top of your head? 
+
+00:17:07,568 --> 00:17:24,408 [Speaker 0]
+Mostly, mo- a lot of it. Um, uh, Avi can answer obviously every, every answer to every question. Um, the C++ base, um, the scoring itself was, um, was sort of a, uh, we used, um, 
+
+00:17:26,468 --> 00:17:47,348 [Speaker 0]
+a SA- a SAS Enterprise Miner to build the, to build the scoring algorithms, and then we converted even that into, into sort of a C, uh, type environment for performance purposes. Now again, this was 20 years ago, so we were making decisions based on what we had. Um, the, um, uh, 
+
+00:17:48,568 --> 00:17:54,948 [Speaker 0]
+I, I, I can get you all of it, Jim. Um, but I, I mean, if you have something specific, um, we can get you the answer quickly. 
+
+00:17:55,928 --> 00:18:07,588 [Speaker 1]
+Um, no, that's fine. That's good enough. So basically, so what I wanted to go, where I wanted to go next is kind of show you the capabilities of something that we did with Ranger, um, 
+
+00:18:08,648 --> 00:18:09,528 [Speaker 1]
+Sunday and Monday. 
+
+00:18:10,388 --> 00:18:14,188 [Speaker 0]
+One last thing, Jim. We hosted it all in the Amazon GovCloud. 
+
+00:18:14,748 --> 00:18:15,428 [Speaker 1]
+Okay, got it. 
+
+00:18:15,668 --> 00:18:16,508 [Speaker 0]
+AWS GovCloud.
+
+00:18:16,756 --> 00:19:48,576 [Speaker 1]
+So Greg, you're familiar, you know, we've gone through kind of our new offering. You're familiar with us from your years of work as an investor and a partner and a customer, and you know that, you know, we're running from CMS, we're pulling, ingesting all of these entities. We're running 150 out-of-the-box ideal customer profiles on these types of entities. Uh, but for all of our customers, some of them need more data and the data in a different way in a custom ICP. So in the old school method, we used to have the engineers hand build that and build code and put it through the system. Uh, we've covered that. Now that the agents have access to all of this, the agentic layer in the middle now allows me to run that and create those from our agent system, because the agent has access to all of our legacy data in our Snowflake infrastructure. So it goes through that same similar type of process that you, you understand. And for some customers, it's not-- it's 100%, for some it's 50%, and some it's 20%. So I want to show you something that I did. So yesterday, Sunday, I did some business development work, um, where I was mapping out paper and pencil medica- medical groupings and what's happening within, um, Medicare access and some of these new technologies for getting wearables and devices and things that are, um, you know, um, 
+
+00:19:49,916 --> 00:20:01,736 [Speaker 1]
+covered by insurance and getting those distributed from healthcare and wellness providers, from people that, you know, may not have been within the traditional system. 
+
+00:20:02,496 --> 00:20:02,756 [Speaker 2]
+Yeah. 
+
+00:20:02,776 --> 00:20:51,736 [Speaker 1]
+And, and now there's an opportunity for them to be covered, and how would we approach them from a Rehinge perspective? So this is in my sales and marketing distribution work. I'm saying, "Hey, how can we go to these groupings of these types of companies that are kind of outside the legacy system, but we can share with them our intelligence with what we have and all of our data, and basically have our agents deliver the custom go-to-market plans for them for this new world?" So we're delivering intelligence that they don't have and the operational plan and the fundamental work for them to do that. So that was my thesis on Sunday, was, okay, I need to spend an R&D session with Ranger and our product on Monday 
+
+00:20:52,956 --> 00:21:16,936 [Speaker 1]
+to do this for sales, and I want to share it with Rob Crozier so that I can give him more guidance as to, "Hey, Rob, these are all these new things that I think are opportunities. With all of your 35 years of human experience, how would you stack rank these and how many people do you know there?" So from a sales perspective, matching our mark- our, our, our offering to our market, that was the lens. 
+
+00:21:18,136 --> 00:21:56,436 [Speaker 1]
+So what Ranger did, um, yesterday, so this was yesterday morning, um, I basically went in and had Ranger, I said, "Look, I want to create a market map of the entire United States healthcare system, and I want to cluster all of these, um, entities." And we, we track some of these providers, but there are other entities right now that are not in our standard ICP scoring system. So, you know, ASCs, we've got adult daycare, uh, some rehab, you know, imaging centers there. So, um, 
+
+00:21:57,496 --> 00:22:16,496 [Speaker 1]
+I said, "I want all of the entities clustered, and I want to build a market map, and I want to impart all of the intelligence that we're delivering out of the box, and I want to layer them in these geos, and I want to be able to visualize to show, 
+
+00:22:17,616 --> 00:22:19,696 [Speaker 1]
+um, potential customers 
+
+00:22:21,096 --> 00:22:52,096 [Speaker 1]
+how market changes, things that are happening within the market and things that we deliver can impact them and the opportunities that they can have from this." So I'm showing you this just to show you kind of the speed of the agentic layer of creating, uh, software. And I will tell you, this is a prototype. So what Ranger has done is this was a couple hours of work, but as you can see here, you, you're very familiar with maps. Um, but what we've done is we've, uh, we've grouped 
+
+00:22:53,136 --> 00:23:17,176 [Speaker 1]
+all of the post-acute and senior care, so assisted living, skilled nursing, home health, dialysis, all came from our, um, and independent rehab and, and LTACs all came from our Snowflake, but we didn't have a couple of these, so Ranger went out and got them. We've got all the hospitals, um, but then Ranger added additional inf- um, groups here. 
+
+00:23:18,376 --> 00:23:57,996 [Speaker 1]
+And then we started layering in, um, some of this wellness and integrative medicine we had, and some of it, um, is new, and it went out and got and it layered in some of these, and then we're starting to layer in payers. And so what I wanted was kind of a visual to understand, you know, to be, be able to map all of the facilities within the market map, and this is all an exploratory prototype. Um, but what he was able to create here is then we layered in a client. So this is Meridian Care Products. This is our demo client that's in your account. 
+
+00:23:58,596 --> 00:23:58,896 [Speaker 2]
+Yeah. 
+
+00:23:58,896 --> 00:24:06,176 [Speaker 1]
+So we can then layer in, so their ICP, so these are their, their ICPs here. So here's one of their target customers here, 
+
+00:24:07,256 --> 00:24:55,732 [Speaker 1]
+and then here's all the details about that customer, that target customer. So we can take that layer off, um, but there is a, you know- As you can-- Um, I did a drill down. So this is all, you know, doesn't have any, all the detailed pile levels that we've done in the other production work that we've done over the years. So this is all just a prototype. Um, I did a drill down into Arizona, so you can look at facility types, you know, all the points on the map by counties, and then you can select all these and you can do all types of work here, you know, based on the data. But the, the point I wanted to share with you, Greg, is Ranger created this. I just gave him the oral instructions, 
+
+00:24:56,752 --> 00:25:01,392 [Speaker 1]
+and Ranger developed this working prototype app on the fly. 
+
+00:25:03,692 --> 00:25:15,612 [Speaker 1]
+Um, so this is something-- So when it comes to prototyping, the AI, if you give it the data and you build the agents, they can deliver this output dynamically. 
+
+00:25:17,552 --> 00:25:18,032 [Speaker 0]
+Pretty cool. 
+
+00:25:18,632 --> 00:26:06,832 [Speaker 1]
+Um, so I don't know. I'll pause there and just let you comment. I don't know how much, you know-- So this is, again, not production level. You know, this is all running locally and the data is all in a little, you know, area in a virtual machine, so it's not connected and it doesn't have the security and all that. But this is how we built three products and this is how it's moving so quickly, is the business people can prototype based on need, and then we're starting to create connections and maps, you know, for all the use cases. So I'm able to understand what do the clients want, and the speed of us then applying that and having the agents take all the data and craft the software is the, the beautiful thing that's really changed over the last year. 
+
+00:26:07,852 --> 00:26:12,012 [Speaker 0]
+Jim, is there a opt-- Is, is, is there a known optimum 
+
+00:26:13,092 --> 00:26:24,232 [Speaker 0]
+sort of input? Like, you know, I just-- Or starting input? Like, I just, you know, blurted out, you know, 10 minutes worth of the history or five minutes of the history. Um, 
+
+00:26:25,912 --> 00:26:42,572 [Speaker 0]
+have you learned yet how to, how to start or how to get a client to start? Do you have like a, a script that you've, that you've, um, that you've designed to do the interview, the initial onboarding interview? Or how are you doing this? 
+
+00:26:43,652 --> 00:26:45,792 [Speaker 1]
+Uh, so for building product? 
+
+00:26:46,392 --> 00:26:48,852 [Speaker 0]
+Well, really anything, but yes. 
+
+00:26:50,192 --> 00:27:02,092 [Speaker 1]
+Um, well, we've got the des- we've got this structure. So as you know, as I explained before with Rehinge, with this new model, I'm, I'm needing to fit kind of all of the work we do has to fit- 
+
+00:27:03,252 --> 00:27:03,792 [Speaker 0]
+The bu- the- 
+
+00:27:03,792 --> 00:27:06,452 [Speaker 1]
+... maybe not perfectly, but it's- 
+
+00:27:06,492 --> 00:27:06,512 [Speaker 0]
+Yeah 
+
+00:27:06,512 --> 00:27:21,572 [Speaker 1]
+... gotta fit within our buckets of what we're doing because we're not just a straight services company. It-- We're an agentic delivery company, and I've-- I think I've got a way to fit the start of this into our revenue engineer component, so full build. 
+
+00:27:21,632 --> 00:27:21,732 [Speaker 0]
+Okay. 
+
+00:27:21,732 --> 00:28:11,492 [Speaker 1]
+Basically, what I'm gonna walk you through is I'm saying, "Hey, Greg, I think for month one, everything's gotta start with this full build because what-- The agents need to know your market deeply." But instead of me then focusing our agents on, "Hey, Greg, how do we get these customers closed?" I think I can bring in Steven and the, and the three of us with Ranger can then more focus on what do your customers really need now, and what does your existing SaaS look like, and how does that need to change to deliver value to them in 2026 and '27? So I think I can fit the start of your product scoping matched to your market, and we can start it as a service within this revenue engineer offering. 
+
+00:28:12,992 --> 00:28:51,112 [Speaker 1]
+So instead of going out in the old school and spending all of the time, you know, we've got a quote. So we've got another, you know, another big app project out there, you know, and the quote for just specking it and doing the data model, it's seven weeks and 60 grand. It's a ton of work. So it's, it's, you know, it's-- We've got limited capabilities in that, but with your team and our agents here, uh, you know, I'm thinking, "Hey." So, uh, let me pull up, I'll pull up the, the document here. Um, hang with me for a second. 
+
+00:28:52,552 --> 00:28:54,032 [Speaker 1]
+Um, all right. 
+
+00:28:56,012 --> 00:29:00,692 [Speaker 1]
+So my thinking is based on what you've told me is if we build out your, your market, 
+
+00:29:02,292 --> 00:29:15,332 [Speaker 1]
+and so we do all of this work so the agent knows your market, and we give you the friends and family pricing, and then concurrently on the revenue engineer engagement, we fit this into kind of our scope. 
+
+00:29:15,892 --> 00:29:15,932 [Speaker 0]
+Yeah. 
+
+00:29:15,932 --> 00:29:33,532 [Speaker 1]
+But we modify it a little bit because I'm bringing Steven. I would never bring Steven in a client. I would work-- If you were a normal client just saying, "Hey, Jim, we've got co- like, cover-- Our product's ready to go. All we want is more signups, and we want you as the revenue engineer to help us with that." I would- 
+
+00:29:33,612 --> 00:29:33,932 [Speaker 0]
+Okay. 
+
+00:29:33,932 --> 00:29:49,972 [Speaker 1]
+So we'd kind of outline that process. I would sit with you at the beginning of the month, and I would say, "What are your objectives? Talk me through those." And I would then translate those with Ranger into outputs, kind of matching these credits, where I would be running all of our agents, 
+
+00:29:51,032 --> 00:30:06,612 [Speaker 1]
+um, from our system, and I would be giving you output, whether it's messaging, whether it's campaign designs, whether it's go-to-market plans, whether it's sales playbooks, whether it's data in your CRM. So I'd be delivering all that for your go-to-market motion. 
+
+00:30:07,472 --> 00:30:08,232 [Speaker 0]
+Okay. 
+
+00:30:08,232 --> 00:30:34,372 [Speaker 1]
+But for here, I think we could shift that into once we know, you know, all the details and the agent Ranger knows all of your market here, who your customers are, then we can instead, we can point it at the product and say, "Hey, the product needs to be updated to serve them." And so we could start the first month s- of the revenue engineer engagement solely on your product.
+
+00:30:36,280 --> 00:31:13,800 [Speaker 0]
+So obviously, obviously, or maybe not so obviously, this is, um, going to dramatically impact your cust- Jim, your customers', um, um, uh, personnel needs, human needs. Um, do you know anything about that yet? I mean, is this taking the place of X or, or X percentage of someone's work, or do, do you know yet? So in other words, if we were out trying to-- If we were out, I'm thinking now about, you know, us supporting Rehinge in bus- from a business development perspective. 
+
+00:31:14,060 --> 00:31:14,540 [Speaker 1]
+Mm-hmm. 
+
+00:31:14,640 --> 00:31:21,920 [Speaker 0]
+Um, and we were going in and we were working with, you know, XYZ company, um, and, 
+
+00:31:23,000 --> 00:31:30,980 [Speaker 0]
+you know, and we got them to hire you guys. I mean, do you get that question? Who is this taking the place of? Or do, do people don't even know yet? 
+
+00:31:32,140 --> 00:31:34,560 [Speaker 1]
+Like, who is Re- Rehinge displacing? 
+
+00:31:35,120 --> 00:31:35,360 [Speaker 0]
+Yes. 
+
+00:31:36,640 --> 00:31:37,020 [Speaker 1]
+Um, 
+
+00:31:38,180 --> 00:31:46,200 [Speaker 1]
+in a roundabout way. So the answer depends. So you-- This, this product question for you is a separate case. Like, we don't expect to do this. 
+
+00:31:46,700 --> 00:31:47,680 [Speaker 0]
+Yeah, I understand that. 
+
+00:31:48,320 --> 00:31:48,520 [Speaker 1]
+Um- 
+
+00:31:48,580 --> 00:31:49,840 [Speaker 0]
+I'm with you. I'm with you on that. 
+
+00:31:50,440 --> 00:31:53,400 [Speaker 1]
+But-- So within a company, um, 
+
+00:31:54,900 --> 00:32:02,380 [Speaker 1]
+we are either going to augment... We're gonna have a-- We're gonna aug- I want to augment the commercial leader. 
+
+00:32:03,400 --> 00:32:10,760 [Speaker 1]
+And depending on the organization side, that title could be different. So these med tech and health tech and wellness startups that are funded- 
+
+00:32:11,460 --> 00:32:11,560 [Speaker 0]
+Yeah 
+
+00:32:11,560 --> 00:32:20,100 [Speaker 1]
+... it's usually the CEO. So it's the founder. So I sit with them, and the major-- The, the, the message is this, is the, the following. 
+
+00:32:21,380 --> 00:32:39,520 [Speaker 1]
+You don't have to learn AI and build AI systems and deploy this technology within your company to do your go-to-market motion. That's not gonna work. It's too hard. It's too expensive. It's gonna take you forever. You need customers. You need a market plan. You need output. You need work. 
+
+00:32:40,820 --> 00:32:53,520 [Speaker 1]
+Rehinge has built those agents, and we're specialists in healthcare, so we can deliver the work. Now, it's complicated to use it, so you're not going to be able to use Ranger and get the output that we can. 
+
+00:32:54,980 --> 00:32:57,120 [Speaker 1]
+So we deliver this as a service. 
+
+00:32:58,020 --> 00:32:59,740 [Speaker 0]
+Yeah, I see what you're saying. That makes sense. 
+
+00:33:00,060 --> 00:33:06,280 [Speaker 1]
+So we are either au- So I don't want to be combative and, you know, basically say, "Hey, you know, 
+
+00:33:08,000 --> 00:33:12,660 [Speaker 1]
+we're going to replace a human," and so they're going to be afraid, and that's real. So- 
+
+00:33:12,840 --> 00:33:13,060 [Speaker 0]
+Right 
+
+00:33:13,060 --> 00:33:20,540 [Speaker 1]
+... you know, so I could be replacing the strategy person. I want to augment them, because you have to have the human in the loop. 
+
+00:33:21,160 --> 00:33:21,360 [Speaker 0]
+Sure. 
+
+00:33:21,660 --> 00:33:21,820 [Speaker 1]
+Um, 
+
+00:33:23,060 --> 00:33:29,840 [Speaker 1]
+what we're really replacing is for those teams is if they need to do this and they can't do it themselves, they go out and they hire the consultant. 
+
+00:33:30,560 --> 00:33:30,680 [Speaker 0]
+Yeah. 
+
+00:33:30,900 --> 00:33:47,560 [Speaker 1]
+Consultant says, "Hey, man, I'm a product go-to-market expert in med tech devices, and I've done this for 30 years. Pay me a retainer of 20K a month for the next four months, and I'll build the plan for you." That's what we're replacing. 
+
+00:33:48,140 --> 00:33:51,180 [Speaker 0]
+And th- and this does it in a couple of days or a week- 
+
+00:33:51,200 --> 00:33:51,480 [Speaker 1]
+Correct 
+
+00:33:51,480 --> 00:33:56,700 [Speaker 0]
+... or whatever, um, and at, at a, at a price far- 
+
+00:33:57,900 --> 00:33:57,900 [Speaker 1]
+Yeah 
+
+00:33:57,900 --> 00:34:03,260 [Speaker 0]
+... far, far less than they would pay to an outside consultant by a long shot. 
+
+00:34:03,560 --> 00:34:09,980 [Speaker 1]
+Correct. So this, this really, uh, you know, I gave some thought about this, but, uh, we're-- it's better, faster, and cheaper. 
+
+00:34:10,760 --> 00:34:16,840 [Speaker 0]
+How is this going to affect, like how, how are the VCs dealing with this? Because this is going to... 
+
+00:34:18,720 --> 00:34:18,920 [Speaker 0]
+I mean, 
+
+00:34:20,120 --> 00:34:30,580 [Speaker 0]
+I mean, this is almost like if you have an idea, you can bring it to life instead of across years. You can, you can, you can bring it to the MVP life, 
+
+00:34:31,960 --> 00:34:32,820 [Speaker 0]
+you know, instantly. 
+
+00:34:32,820 --> 00:34:35,180 [Speaker 1]
+Any- anybody can create an MVP now. 
+
+00:34:35,780 --> 00:34:36,120 [Speaker 0]
+Yeah. 
+
+00:34:36,180 --> 00:34:48,780 [Speaker 1]
+You do not have to learn programming. So when it comes to design, the bottlenecks were for coding, you had to spend years to learn how to code Python, C++, JavaScript- 
+
+00:34:48,800 --> 00:34:48,820 [Speaker 0]
+Right 
+
+00:34:48,820 --> 00:34:53,940 [Speaker 1]
+... all that. You had to learn all the infrastructures. You had to have a team. Nobody could do it themselves. 
+
+00:34:54,280 --> 00:34:54,440 [Speaker 0]
+Right. 
+
+00:34:55,000 --> 00:34:56,680 [Speaker 1]
+The agents can do that now. 
+
+00:34:57,519 --> 00:35:37,400 [Speaker 0]
+Yeah, it's amazing because I was thinking about the-- as I was talking, I was almost about to ask myself questions about, you know, what happened with all of that. Because when we would change and go, say, from a, a state-based environment, which was really just an API kind of data exchange, they would give us data, we would score it and give it back, and there was no real UI other than a dashboard and some other stuff. Um, but then when we went to the-- The first time we had an actual client-facing UI and scoring system was in 2010 when we went into the nursing homes, um, and I can remember 
+
+00:35:38,480 --> 00:35:45,380 [Speaker 0]
+Taylor was still in college, I think, uh, when we first started doing this in like 2008, 2009. Um, 
+
+00:35:46,500 --> 00:36:02,500 [Speaker 0]
+and I can remember staying up all night with him multiple times just coming up with scoring engines for the various entities. So we were working with, say, a Department of Human Resources in Pennsylvania. Well, they had-- Even though we were starting with Medicaid, 
+
+00:36:03,640 --> 00:36:28,220 [Speaker 0]
+it suddenly went from there to child welfare, to food stamps, to, um, mental health, and all their other things that they needed scoring systems on. And I mean, this was like-- This went on for literally years, scoring these kinds of things and coming up and finding new inputs and then having to rescore based on the new inputs and so on and so forth. And it was a disa- But you-- 
+
+00:36:30,520 --> 00:36:45,740 [Speaker 0]
+Based on what I know, you could literally come up with a scoring system that's more accu- but, but if you have the data- You could come up with a scoring system more accurate, faster, um, um, more approachable. 
+
+00:36:45,800 --> 00:36:49,000 [Speaker 1]
+Greg, our, our agents create all of our ICPs. You're right. 
+
+00:36:49,100 --> 00:36:51,820 [Speaker 0]
+Yeah. Yeah. Yeah. 
+
+00:36:51,880 --> 00:37:00,260 [Speaker 1]
+And you remember the old process. The old process was, "Hey, we gotta sit on a call," and I'd have to-- it'd be Crozier, myself, and Mati. 
+
+00:37:00,260 --> 00:37:01,460 [Speaker 0]
+[coughs] Yeah. 
+
+00:37:01,480 --> 00:37:19,920 [Speaker 1]
+And then we'd have to work with you, and then we'd have to talk through it, and then Mati would have to write a spec, and the spec-- And so that was hard to do because he had to know all the data, and he had to think through that. And Olivier, the PhD, needed a spec from Mati, so Mati would design that. It was hard to, hard to replicate with a human. 
+
+00:37:20,580 --> 00:37:20,680 [Speaker 0]
+Yeah. 
+
+00:37:21,180 --> 00:37:42,460 [Speaker 1]
+Easy to replicate for an agent if they have the access to the data. So then the PhDs would need to code the algorithm, then we'd have to drop it into the system, then we'd have to run, then we'd have to do QA, deploy the app. That, you know, one to-- one day to one week's worth of work from multiple people is now done in minutes to hours. 
+
+00:37:43,740 --> 00:37:52,560 [Speaker 1]
+Um, so you know my background. I commit now, over the last year, I'm pushing lots of code to GitHub. 
+
+00:37:53,620 --> 00:37:53,980 [Speaker 0]
+Amazing. 
+
+00:37:54,000 --> 00:38:05,280 [Speaker 1]
+I'm out-producing our engineers, and they are fine. So anybody can do it. You have to just commit to learning it. But the bottleneck of having to learn-- 
+
+00:38:06,420 --> 00:38:12,300 [Speaker 1]
+You know, when I formed the company and Brandon approached me, I was like, "I'm not doing SQL stuff, and I'm not hand coding. I'm just-" 
+
+00:38:12,380 --> 00:38:12,760 [Speaker 0]
+Right. 
+
+00:38:12,760 --> 00:38:20,960 [Speaker 1]
+"... but, you know, I'll hire the people." So I was the only non-engineer, and he said, "Sager, you're the only founder we've ever funded that's not the engineer." 
+
+00:38:21,720 --> 00:38:22,440 [Speaker 0]
+That's amazing. 
+
+00:38:22,500 --> 00:38:24,140 [Speaker 1]
+Now I'm a heavy-duty product guy. 
+
+00:38:25,640 --> 00:38:25,920 [Speaker 1]
+Um- 
+
+00:38:25,960 --> 00:38:26,280 [Speaker 0]
+Wow. 
+
+00:38:26,280 --> 00:38:33,140 [Speaker 1]
+But in showing you this, I want to show you an example of, of-- So with your voice and with the agents. Now, 
+
+00:38:34,760 --> 00:39:04,940 [Speaker 1]
+from, you know, the, the last time we spoke until now, you know, I've spent 1,500 to 2,000 hours learning. I consu- five, at least five hours a day, all nonstop learning, listening to all these people. So, so our intellectual property now is in my head, and now I put it down into the agents to learn how to build these. But just to show you another example of an app. So this is to- our top-of-the-funnel stuff for Rehinge. Have you taken a look at any of these Market Pulse articles? 
+
+00:39:05,440 --> 00:39:05,760 [Speaker 0]
+Yes. 
+
+00:39:06,580 --> 00:39:07,780 [Speaker 1]
+Um, what were your thoughts? 
+
+00:39:08,980 --> 00:39:14,000 [Speaker 0]
+Well, I, I mean, the-- a couple things. The first thing is, it's, 
+
+00:39:15,640 --> 00:39:15,680 [Speaker 0]
+uh, 
+
+00:39:16,820 --> 00:39:27,220 [Speaker 0]
+I don't know that, uh, that this is more comprehensive than anything I've seen for anything, right? This ad- this attacks every-- This addresses or 
+
+00:39:28,400 --> 00:39:36,480 [Speaker 0]
+somehow attaches itself to every issue that it, that, that one could possibly think, right? There's an answer for everything. 
+
+00:39:36,760 --> 00:39:37,200 [Speaker 1]
+Mm-hmm. 
+
+00:39:37,220 --> 00:39:42,760 [Speaker 0]
+Like, and what I was thinking about was we have this, um, we have another product called Cloak, K-L-O-K dot global. 
+
+00:39:43,420 --> 00:39:43,820 [Speaker 1]
+Yeah. Okay. 
+
+00:39:43,820 --> 00:39:48,020 [Speaker 0]
+And, and Cloak, you know, we've gone through and, and I-- 
+
+00:39:49,160 --> 00:39:51,400 [Speaker 0]
+Now, there are multiple people working on it, but, 
+
+00:39:52,740 --> 00:39:56,280 [Speaker 0]
+but what the parallel to me, or the non-parallel to me was, 
+
+00:39:57,460 --> 00:40:00,660 [Speaker 0]
+we have these white papers in, in Cloak Global under Resources. 
+
+00:40:01,020 --> 00:40:01,240 [Speaker 1]
+Mm-hmm. 
+
+00:40:01,380 --> 00:40:11,020 [Speaker 0]
+Those white papers have been produced over years, but they don't come anywhere close to addressing the depth and variations of questions that this does. 
+
+00:40:13,020 --> 00:40:13,640 [Speaker 0]
+Not close. 
+
+00:40:13,680 --> 00:40:17,100 [Speaker 1]
+So I'm familiar with all that from our previous work experience. One of the- 
+
+00:40:17,300 --> 00:40:17,500 [Speaker 0]
+Yeah 
+
+00:40:17,500 --> 00:40:23,520 [Speaker 1]
+... the, the, the things that I accepted last September was, you know, I'm listening to, you know, 
+
+00:40:24,620 --> 00:40:31,800 [Speaker 1]
+I had the ability through X and YouTube and curating these people to listen to the top minds in agentic, 
+
+00:40:33,220 --> 00:40:39,480 [Speaker 1]
+uh, technology, and I came to this acceptance quickly, and I was like, if you are in-- 
+
+00:40:40,700 --> 00:40:47,100 [Speaker 1]
+if you're building agents and you, you've got data, you're not only a data provider, but you're also a publisher. 
+
+00:40:49,420 --> 00:40:49,460 [Speaker 0]
+Wow. 
+
+00:40:49,460 --> 00:40:58,700 [Speaker 1]
+And so I remember when I showed this prototype to Rob, he was like, "What are you doing?" I was like, "Eh, you know, I'm moving so quickly." But I want to show you this. So this runs three times a day. 
+
+00:41:00,020 --> 00:41:04,800 [Speaker 1]
+Uh, so Ra- I built this with Ranger. None of our engineers have touched any of this. 
+
+00:41:06,100 --> 00:41:24,480 [Speaker 1]
+So this is an agent for the Market Pulse and what he does, and here he is. So I committed all this code. I run this, it's, uh, there's a human in the loop. I, I approve it before it pushes, but it runs in our environment. It's 7:07. I push the button, it goes to the app here, 
+
+00:41:26,740 --> 00:42:10,304 [Speaker 1]
+in here, because Rob had asked, he said, "Look, I wanna, you know, for anybody selling into SNFs from a vendor side of it, they wanna know what's going on." So they're drinking their coffee and they wanna see this. So what does Ranger, uh, what does the Market Pulse agent do? So here's the code. It's all here. Um, I built it from here in our, in our Ranger environment. So he's one of our agents, and every day he, or Monday, Wednesday, and Friday, he goes out and he reads all-- His instructions are he reads all of the major news sources for SNFs that are relevant to somebody selling something to them. So- 
+
+00:42:10,484 --> 00:42:37,104 [Speaker 0]
+We were, we were having a discussion. I'm about to change gears slightly on you, but, but still on this topic. Um, but I'm about to change companies on you. So one of the things that we're doing, I don't know if I told you this, I know I told Rob this, but we're building a, uh, building out a, an old nonprofit that I started back in 1993 called Faith and Families. We're rebranding it to Faith, Friends, Family, um, or F3, if you will. 
+
+00:42:37,404 --> 00:42:37,624 [Speaker 1]
+Mm-hmm. 
+
+00:42:37,704 --> 00:43:22,664 [Speaker 0]
+Um, and what we're going to be doing is we're going to be, um, creating a, for disaster, the emergency management land, we're going to create a, a communications sort of convening module to bring different groups together, ranging from a small town mayor to, uh, you know, to a state emergency manager. We, we've built a, an, a LLM or more of a RAG, uh, to kind of go with that, that allows people to ask, you know, everything from very simple questions to very sophisticated questions that involve FEMA and funding and purchasing. And we're going to be, we're going to be really convening all of the people who sort of see FEMA as this mis- mystical kind of thing. But all FEMA really is, is a bank. 
+
+00:43:23,044 --> 00:43:23,464 [Speaker 1]
+Mm-hmm. 
+
+00:43:23,564 --> 00:43:52,724 [Speaker 0]
+And, and, and so taking all of that and taking, you know, what is it that, that, that, that these small town mayors want to know? And what, what can we do? What can we provide them? Can we provide them a marketplace? Probably. Can we provide them a, you know, this, this LLM? We're going to be working with, uh, uh, Esri and ArcGIS to create a sort of a, an ecosystem that supports these people from a digital perspective. And we have all these other things that we want to do. 
+
+00:43:53,944 --> 00:44:12,824 [Speaker 0]
+But the biggest thing of all right now is trying to figure out how are we going to recruit all these people? How are we going to let them know that all this is going? That's what brought up, that's what brought up this whole topic. When I told you I was looking at this and thinking about, well, you know, we did this with Cloak, and we really didn't do it very well. We've got some great white papers. 
+
+00:44:13,104 --> 00:44:13,444 [Speaker 1]
+Sure. 
+
+00:44:13,444 --> 00:44:20,584 [Speaker 0]
+But it's not this, right? And so being able to take this concept and build it into 
+
+00:44:21,784 --> 00:44:25,544 [Speaker 0]
+emergency management land in, in the F3.now app 
+
+00:44:26,584 --> 00:44:44,204 [Speaker 0]
+and let people just, you know, just go through this and, and, you know, kind of get their, "Here's what's going on. Here's what's new. Here's what's happening with debris removal here." The, the, this is a, this is a, uh, 500 billion dollar ecosystem. 500 billion. 
+
+00:44:45,304 --> 00:45:03,864 [Speaker 0]
+And it's run by people that just who you would think, people that used to drive the debris trucks. And, and there's just, you know, and people who grew up in the FEMA world, and there's all, and, and state emergency management. These are not like sophisticated real people, but they're being forced to be. 
+
+00:45:04,264 --> 00:45:04,344 [Speaker 1]
+Yeah. 
+
+00:45:04,344 --> 00:45:34,584 [Speaker 0]
+And so needing to educate them, whether they be a vendor trying to serve that community, a small town mayor saying, "Oh my God, what do we do?" To a state who's trying to get FEMA to give them more money, to FEMA trying to make better decisions at scale. There is nobody that's doing that, because everybody that's sophisticated in it runs a 100, 100 million dollar or 500 million dollar consulting firm to help them figure it out. 
+
+00:45:35,204 --> 00:45:35,644 [Speaker 1]
+Grant- 
+
+00:45:36,204 --> 00:45:36,984 [Speaker 0]
+And it's crazy 
+
+00:45:36,984 --> 00:45:47,604 [Speaker 1]
+... technology and data sets, it is almost unlimited the intelligence that you can extract from it with the writing capabilities and the reasoning capabilities that these models have. 
+
+00:45:48,004 --> 00:45:48,044 [Speaker 0]
+Yeah. 
+
+00:45:48,044 --> 00:46:05,984 [Speaker 1]
+They're smarter than you. They're smarter than me. They don't have all of our skills and experience. Um, but the writing, you know, I've done a side project. We wrote a business book, 60,000 words. The editors, I feel like I'm managing a team of 20 people now with all my editing work. 
+
+00:46:06,224 --> 00:46:06,264 [Speaker 0]
+Wow. 
+
+00:46:06,264 --> 00:46:47,344 [Speaker 1]
+And it's, um, so I want to show you here. So I built this thing. What this does is it goes out every Monday, Wednesday, and Friday. It reads all of the relevant, um, publications. It ana- it determines what's relevant to a Medicare sales or to a, a vendor selling product to SNFs. So it reads them, it interprets them, it analyzes, it reasons, it summarizes. Then it goes into our Snowflake, and it takes this, and it goes into our Snowflake and looks at all the facilities and pulls out all of our proprietary intelligence to enrich this and attach it to here. 
+
+00:46:49,084 --> 00:47:04,704 [Speaker 0]
+And if you think about applying this to sort of the ground fusion and political side, Jim, there's so many things here that I can't even... I mean, John and David, just I know you've heard me say this before, and I'm sure you're going to roll your eyes and say, "Okay, boomer, thanks." But, but 
+
+00:47:05,724 --> 00:47:35,284 [Speaker 0]
+there has never, ever in the history of the world been a better time to be in this business, in business period, with this type of technology at your fingertips, where it's so new that, that the likelihood of there being a combination of somebody with your idea or with an idea and the capabilities to understand and build what Jim and these guys have done. I mean, 
+
+00:47:36,784 --> 00:47:38,564 [Speaker 0]
+I, I, I- 
+
+00:47:38,564 --> 00:47:46,404 [Speaker 1]
+You're a half center. You're under a one percenter. I'm in the same boat, but 98, 99% of the world are terrified of this, and they're not going to do it. 
+
+00:47:48,384 --> 00:47:55,424 [Speaker 0]
+I just... This is unbelievable. I mean, you could build a business in, in, in, in days, weeks, a month. 
+
+00:47:55,444 --> 00:48:41,484 [Speaker 1]
+The VCs predict the solopreneurs. There is, you know... So it, here, here's the arc. When I was building this, like a year ago, they said there will be a billion-dollar company with under 10 employee, billion-dollar valuation, right? So, you know, you're raising money. So there, there, there will be a unicorn- ... with under 10 people. That was a year ago. Then it was, six months ago, it was like, there will be a unicorn with one person. Now they're like, there will be a unicorn with no working employees, just an administrator human. Um, I'm going to show you under the hood just so you can-- I know I'm throwing a lot at you, but this is how that market pulse works. So here he is. I built him 
+
+00:48:43,344 --> 00:48:45,544 [Speaker 1]
+in Tokyo, Japan, on my vacation. 
+
+00:48:46,984 --> 00:48:55,044 [Speaker 1]
+I was jet-lagged. I was waking up at 4:00 AM. I was like, "I'm not going around walking around Shinjuku at 4:00 AM." Um, and here he is. 
+
+00:48:57,404 --> 00:49:01,264 [Speaker 1]
+This is-- So this is an example. Uh, so this is what he does. 
+
+00:49:02,624 --> 00:50:02,164 [Speaker 1]
+And I didn't hand code this, Greg. I had Ranger, Ranger built this. So every one of these skills, our agent built, coded, but I instructed it, and I asked it, and I evaluated it. So I used my voice and my knowledge to apply to the agent. So it created all of this, and these are, these are the files, and then it converted it into-- it generated all the code, and it pushed all the code from my machine into GitHub, and here's all the code. And so now I'm a full-on product producer. So none-- nobody else in the company has touched this at all. I built it all myself, and it was just a-- you know, I was like, "Do I need to do more of this?" It's-- This is just one example of-- So I'm not trying to show that to you to pa- you know, make myself look good. I'm just showing you, this is what's possible from non-engineers. And the question is, if, if you have that data and you know 
+
+00:50:03,184 --> 00:50:11,124 [Speaker 1]
+what needs to be extracted from that data that analysts do, like, it-- this-- we're replacing all of the analysts, 
+
+00:50:12,184 --> 00:50:24,324 [Speaker 1]
+and we're replacing the people manipulate-- the data engineers and the data scientists manipulated the data to give to the analysts to extract intelligence, and then you're, you're eliminating the writer. 
+
+00:50:28,284 --> 00:50:37,104 [Speaker 1]
+So I'll pause there. Um, does it-- I mean, in seeing this, does it-- do you have any thoughts on, like, this is, this is what this whole thing is. 
+
+00:50:37,764 --> 00:50:37,984 [Speaker 0]
+Yeah. 
+
+00:50:38,044 --> 00:50:38,544 [Speaker 1]
+This was a- 
+
+00:50:38,784 --> 00:50:39,144 [Speaker 0]
+I, I- 
+
+00:50:39,144 --> 00:50:40,384 [Speaker 1]
+It's a two-day- 
+
+00:50:40,424 --> 00:50:44,324 [Speaker 0]
+I have lots of, I have lots of thoughts. [laughs] Um, um, 
+
+00:50:45,704 --> 00:51:16,944 [Speaker 0]
+I, I, I don't want to step on John David. I think John David's got a couple of questions, like how do we realistically connect and start, start building this and being sure that, you know, we're, we're giving appropriate due dollars and everything else to Rehinge and you, Jim, for what you guys have done. But I want to be sure, so I want to be sure that if there are questions that JD has, that we can talk about those. But as I said, I mean, we've done some of these things. Like, we built something called-- There's a bunch of, uh, microsites out there called Medicaid Matters- 
+
+00:51:17,324 --> 00:51:17,524 [Speaker 1]
+Mm-hmm 
+
+00:51:17,524 --> 00:51:41,244 [Speaker 0]
+... for the st- for the states. Um, and it really just gives people in those states, you know, we, we, we-- kind of a marketing, sort of a marketing tool in a way. And we just say, "Hey, if you got questions about this, just go to Medicaid Matters." And, and, and we've started that kind of, that drumbeat a little bit. Um, but, but again, what I'm thinking at this juncture 
+
+00:51:42,384 --> 00:51:43,004 [Speaker 0]
+is that, 
+
+00:51:44,024 --> 00:51:44,584 [Speaker 0]
+is that 
+
+00:51:45,804 --> 00:51:47,524 [Speaker 0]
+we could and should 
+
+00:51:49,024 --> 00:52:07,644 [Speaker 0]
+do everything we can to build as much as we can, as quickly as we can, to get the CoverMe agents not only prepared for the BD side, the business development side, and sales and marketing, but also for 
+
+00:52:08,664 --> 00:52:28,484 [Speaker 0]
+the actual sort of code rebuild. So my-- this probably wasn't the intention, but my takeaway from all of this was, it's not just about the sales and marketing side. We need to use this now to start rebuilding our code base that is dead thanks to, you know, the death of SaaS. 
+
+00:52:29,344 --> 00:52:41,844 [Speaker 1]
+Correct. And that's, that's what my understanding is. So we would apply-- So you wouldn't be a stan- typical revenue engineer client because there we're focusing all of our agents and resources on 
+
+00:52:42,924 --> 00:52:46,644 [Speaker 1]
+taking your brand and your offering to the client so they use it and pay you. 
+
+00:52:47,224 --> 00:52:47,444 [Speaker 0]
+Yeah. 
+
+00:52:47,504 --> 00:52:52,344 [Speaker 1]
+For actually, it needs to know who they are and how they work and what their systems are, 
+
+00:52:53,444 --> 00:52:55,064 [Speaker 1]
+but we would focus it on 
+
+00:52:56,124 --> 00:53:08,604 [Speaker 1]
+impro- on CoverMe version 3.0 for Agentic. So it would be focused on the product build. So it's product development, but it's from the market lens looking at an existing product. 
+
+00:53:09,064 --> 00:53:28,524 [Speaker 0]
+Right. Like, I can tell you one thing that, that we never had that, that ended up being almost-- It wasn't the death of us, but it was as close as you can get. It is really hard to, to pull all these things together and get them into, get them into a, um, 
+
+00:53:30,064 --> 00:53:38,544 [Speaker 0]
+a consumable bucket by the EHRs, because the EHRs really, in, in the acute care space, the EHRs control everything. 
+
+00:53:38,804 --> 00:53:38,844 [Speaker 1]
+Yeah. 
+
+00:53:38,844 --> 00:54:08,564 [Speaker 0]
+You know, Epic, Cerner, et cetera. And while we tried a couple times and got invited to a couple of their conferences, it was a multi-year process to get your product or your, your data even, where it was accessible and usable by them. And in the meantime, they were working against you, building their own. They'd find the markets like what they did with us. They found a market with us and one of our biggest customers and went and just basically, while they were talking to us about 
+
+00:54:09,964 --> 00:54:15,224 [Speaker 0]
+in integrating, they went and built their own and, uh, killed us. That-- And it happened during COVID. 
+
+00:54:16,544 --> 00:54:16,544 [Speaker 1]
+It- 
+
+00:54:16,584 --> 00:54:17,344 [Speaker 0]
+And it was like-
+
+00:54:18,164 --> 00:54:18,724 [Speaker 1]
+I think nowadays, Greg- 
+
+00:54:18,724 --> 00:54:29,264 [Speaker 0]
+You know, those are the kind of things that, that, you know, now in retrospect, if had I had this capability, I, I never would have died, right? 
+
+00:54:29,684 --> 00:54:29,944 [Speaker 1]
+Yeah. 
+
+00:54:30,104 --> 00:54:32,504 [Speaker 0]
+I mean, I sort of feel like we're being resurrected in a way. 
+
+00:54:33,204 --> 00:54:50,804 [Speaker 1]
+So I've got here, so I, I built this-- Ranger and I built this entire app prototype. I handed-- I did 85% of it. Um, I used to start doing it on my own, and then I realized it's smarter to have the AI. If the AI knows the customer, I'm like, it needs to know the product. So now, um, 
+
+00:54:51,884 --> 00:55:01,004 [Speaker 1]
+it-- but when I built it, Greg, I knew early on I was gonna have human users, but we're adding the MP- MCP servers. I think next year, 
+
+00:55:02,164 --> 00:55:26,304 [Speaker 1]
+p- customers are gonna sign up with their Claude. Claude's gonna sign up. Your Claude's gonna come, and you're gonna get Rehinged intelligence here, and it's gonna-- and this is gonna-- you'll have an account here, but you're not gonna log in here. You're gonna pull this stuff into your AI, and your Claude is gonna be pulling in your CRM and all this stuff. So that's where it's heading. It's looking like these guys here- 
+
+00:55:27,384 --> 00:55:27,464 [Speaker 0]
+Yeah 
+
+00:55:27,464 --> 00:55:33,404 [Speaker 1]
+... are going to be the interface to all of the SaaS, or most of it. 
+
+00:55:34,184 --> 00:55:36,904 [Speaker 0]
+So that's kind of your roadmap, Jim? Is that where you're heading? 
+
+00:55:37,824 --> 00:55:39,344 [Speaker 1]
+Well, [chuckles] yeah. 
+
+00:55:39,384 --> 00:55:41,644 [Speaker 0]
+Or you're being, you're being pushed there? [chuckles] 
+
+00:55:41,644 --> 00:55:55,244 [Speaker 1]
+We're not being pushed. It will, will be pulled. I, I'm, I want to be ready. So, you know, the website and the product, I had to think about w- next year, what percentage of my users are going to be human compared to agents? 
+
+00:55:56,344 --> 00:55:57,724 [Speaker 1]
+And I need to be prepared for both. 
+
+00:55:58,564 --> 00:55:58,864 [Speaker 0]
+Wow. 
+
+00:56:00,324 --> 00:56:29,804 [Speaker 1]
+So the-- when you think about it, you know, um, so the agents, the real power in here is all the connectors. And so all the agents, you know, we've got all the, we've got all the instructions. You know, I, I updated three agents yesterday. I did a full automation. Uh, Ranger did it. Took about two hours. Um, but this basically, we automated the com- this, um, completion of this. 
+
+00:56:30,904 --> 00:57:05,484 [Speaker 1]
+I used to have five human steps in the loop because I needed to QA it, and it took me 20 minutes per. And I was like, "All right, I'm-- I need to be able to do 10 of these a day, not three." And so I eliminated three of the most cumbersome steps, and now it's, you know, human in the loop to approve whether we're going to run it, human in loop to approve the final QA from the hostile reviewer and to see if it gets pushed to the account, and then I push the button on the email to send it to the client. So the speed at which you can upgrade these things, Greg, it's, it's almost real time. 
+
+00:57:06,844 --> 00:57:16,664 [Speaker 0]
+So Jim, what do, what do we realistically do next here? I know that was the point of the call, and I took us way down a different path, but what, what, what do we do next here? I mean- 
+
+00:57:16,704 --> 00:57:17,004 [Speaker 1]
+Well, and- 
+
+00:57:17,004 --> 00:57:24,084 [Speaker 0]
+... you know, John David's got, got the time to learn it, and he's got the brain to learn it. Um, 
+
+00:57:25,304 --> 00:58:07,484 [Speaker 0]
+um, I'm, I'm still thinking at this juncture that my highest and best use is just talking, and I'm getting better at it, by the way, of just talking all this crap into, into, you know, the history of it, things I know about it, et cetera. I'm getting better about talking that in. But we've got to find a way to, to, to connect with you guys, to, to build our own, our own sort of infrastructure so that, so that you don't have to spend an, you know, hours on a call with us trying to explain, "Okay, we've already done that. This is good, but here's what you got to do." I mean, I don't know. I'm not sure what, what-- 
+
+00:58:08,604 --> 00:58:17,004 [Speaker 0]
+we're, we're ready, you know, should I, should I, you know, rent an office and send John David to San Diego for a couple days? Or what, what do we do? 
+
+00:58:18,224 --> 00:58:22,224 [Speaker 1]
+As, as I, as I told you, Greg, you don't-- the location doesn't matter. 
+
+00:58:22,924 --> 00:58:23,244 [Speaker 0]
+Yeah, yeah. 
+
+00:58:23,324 --> 00:58:25,104 [Speaker 1]
+Um, so there's, uh, John David- 
+
+00:58:25,124 --> 00:58:32,884 [Speaker 0]
+But, but, but, but I'm 6- but I'm 66 years old, and, and, and it's always mattered my whole life, so I'm gonna keep saying that. [laughs] 
+
+00:58:32,884 --> 00:58:46,824 [Speaker 1]
+Well, the, the human relationships do, and the trust factor does. But when it comes to this type of work, like I told you, two-- you know, our team of four of us, two of the guys, and they worked on Ground Fusion, you know, they're-- one's in Argentina, one's in Brazil. 
+
+00:58:47,404 --> 00:58:47,984 [Speaker 0]
+You never met them. 
+
+00:58:48,224 --> 00:58:49,744 [Speaker 1]
+Never met them. And- 
+
+00:58:49,784 --> 00:58:50,164 [Speaker 0]
+Unbelievable 
+
+00:58:50,164 --> 00:59:16,784 [Speaker 1]
+... I see them on video. I know them well. We communicate daily through Slack, so we have the relationship. We d- have-- just haven't done the fit, you know. I know all of his pet birds when they're making noises and, you know, the kids and the grandma and all that stuff, you hear it. Um, but the connection and the ability to produce work from product builders, loca- location only matters for the human side of it. 
+
+00:59:17,924 --> 00:59:34,484 [Speaker 1]
+Um, so the, you know, the traditional method, like this other big project, they have a pretty good-- like, I know kind of exactly what they want high level. They want, you know, us to rebuild 
+
+00:59:36,084 --> 00:59:58,704 [Speaker 1]
+all of our agent, agentic stuff in a different use case for businesses, what they've got proprietary data. So it's not kind-- it's not, you know, it doesn't compete with us. But building this sys- system is, is not an easy thing to do. It's some of the-- like, the knowledge that, that we have is the hard part. The thought was there's almost no way I can 
+
+01:00:00,024 --> 01:00:15,684 [Speaker 1]
+wrap my mind around spending, you know, keeping everything that we're doing with Rehinge and trying to scope out everything you want to do in the traditional old school method and, you know, put all the, the scope and then write the spec and do all that stuff. I think 
+
+01:00:17,024 --> 01:01:51,872 [Speaker 1]
+the-- my, my thought was the, the, the most expeditious way to get things moving quickly is fit you into our sta- our, our standard offering here, our structure. We will change the scope of the ren- revenue engineer to focus on your product. And we will work on the alignment of your market and the needs and their systems and all the customers that we would have within the full build. So Ranger would have that in memory for you and our outputs, and we just go month to month. And you basically say, "Hey, if it gets to a point where you can do it all, you just, you know, and you don't need us anymore, that's great." That's actually where, where we want to go. Um, but if you still keep-- you, you evaluate each month the, the, the volume, you know, the speed of what we've produced. Um, starting out, we're not writing code. We're tea- we're building specs for you and teaching you and building architecture and teaching you, looking at the product and coming up with, how do we go from CoverMe 2.0 to Agentic CoverMe? What does the market need? What do your customers need? What do the SNFs need? What works really well? What doesn't? And the beauty of it, Greg, is all of the knowledge in your head is now directly relevant because you work it on these recorded calls and the AI can process all of it, wherein, you know, last year you'd have to talk to the engineers and we'd have to try to interpret it, and then we'd only get 30% of it and then give it to the engineers and it, you know, so the, the signal gets lost. 
+
+01:01:52,852 --> 01:01:53,792 [Speaker 0]
+Okay. 
+
+01:01:53,792 --> 01:02:28,032 [Speaker 1]
+Um, so you can-- you could probably have-- I could tell you, because we've done this, you could probably do a, a couple of, you know, my kind of workflow sessions, you know, when I'm in, my friend calls it rage coding. It's four to six hours where you get in the flow and you're just building and you're going f- you know, four to six hours straight with the AI. You're talking, reviewing, and updating and letting the AI do the work. So you're instructing a team of agents on what to build and you're looking at what they build. 
+
+01:02:28,892 --> 01:02:29,252 [Speaker 0]
+Okay. 
+
+01:02:30,632 --> 01:02:47,912 [Speaker 1]
+So that was my interpretation of, hey, how does this work? You know, I, I don't think there's any way we could try to spec out what you have, right? I mean, it would ha- if you wanted a spec, you know, we'd have to put a price tag on it. We'd have to look at everything and it would be paid work and, you know, we could do it. 
+
+01:02:47,952 --> 01:02:48,152 [Speaker 0]
+Yeah. 
+
+01:02:49,352 --> 01:02:55,712 [Speaker 1]
+Um, and with these other guys, we've done enough with them where that's what they need. So they need- 
+
+01:02:55,752 --> 01:02:55,952 [Speaker 0]
+Yeah 
+
+01:02:55,952 --> 01:03:19,192 [Speaker 1]
+... that detail. So they're, they're getting a data model. They're getting a detailed specification that any engineering team could build from to build their agentic product for mid-market companies that lay-- unify their, their market, their financials, and all their human capital with the AI intelligence layer in the middle of it. 
+
+01:03:19,932 --> 01:03:20,852 [Speaker 0]
+That makes sense. 
+
+01:03:20,912 --> 01:03:30,892 [Speaker 1]
+And so we, you know, we, we'll do-- Next year, I might not do that project, but we'll do that project, you know, because that funds our development and our team. 
+
+01:03:31,532 --> 01:03:31,892 [Speaker 0]
+Okay. 
+
+01:03:31,892 --> 01:03:44,232 [Speaker 1]
+Um, you know, working with you in this, I'm thinking, hey, if this works well monthly and you want to keep layering in other projects, this could be a template to move forward. Or- 
+
+01:03:44,292 --> 01:03:44,392 [Speaker 0]
+Yeah 
+
+01:03:44,392 --> 01:03:57,652 [Speaker 1]
+... or we could decide that there's a better way to do it. Like, I, I gave some cycles and thought about it and said basically, you know, you've got 10 different ideas, like the FEMA thing that you just-- like, all of those could be offerings. 
+
+01:03:58,252 --> 01:03:59,192 [Speaker 0]
+Yeah. 
+
+01:03:59,212 --> 01:03:59,852 [Speaker 1]
+And so what I've- 
+
+01:03:59,892 --> 01:04:00,212 [Speaker 0]
+Yeah, agreed 
+
+01:04:00,212 --> 01:04:05,792 [Speaker 1]
+... kind of done with Rob is like, hey, I can't, you know... Like, deciding what to do is the hard part. 
+
+01:04:06,332 --> 01:04:06,752 [Speaker 0]
+Yeah, agreed. 
+
+01:04:06,792 --> 01:04:18,152 [Speaker 1]
+It's not like how, what-- Like, I could spend, you know, 10 hours a week just on these discovery calls with potential partners and never get anywhere to revenue or building just because- 
+
+01:04:18,272 --> 01:04:18,412 [Speaker 0]
+Yeah 
+
+01:04:18,412 --> 01:04:19,352 [Speaker 1]
+... too many variables. 
+
+01:04:20,052 --> 01:04:28,852 [Speaker 0]
+Yeah, that makes perfect sense to me. Um, okay. So what then is our next step? Do we need to put some kind of a-- 
+
+01:04:30,112 --> 01:04:31,932 [Speaker 0]
+What, what, what, what do we do n- what do we do- 
+
+01:04:32,032 --> 01:04:32,212 [Speaker 1]
+Well- 
+
+01:04:32,212 --> 01:04:34,212 [Speaker 0]
+... to- today, tomorrow, this week? 
+
+01:04:34,252 --> 01:04:36,972 [Speaker 1]
+What, what, what are your thoughts on this? Do you like this? 
+
+01:04:37,492 --> 01:04:38,432 [Speaker 0]
+Yeah, I love it. 
+
+01:04:39,072 --> 01:04:40,452 [Speaker 1]
+Um, is the pricing fair? 
+
+01:04:41,632 --> 01:05:00,312 [Speaker 0]
+Yeah, I need to, uh, float it by Catherine, obviously, and, and we need to kind of talk through a few things. But it's s- honestly, it seems more than fair to me. Um, and, uh, I'd be ready to get started here, like, now, like soon. [laughs] This week. 
+
+01:05:00,552 --> 01:05:03,232 [Speaker 1]
+We, we could start this week. I will email this to you. 
+
+01:05:03,892 --> 01:05:04,052 [Speaker 0]
+Okay. 
+
+01:05:04,072 --> 01:05:15,512 [Speaker 1]
+And I just want to say, starting out, like, the scope, because of the unknowns, like, I don't really know everything that you have. You've described it on a high level, but we won't, Steve and I won't know until we start getting in there. 
+
+01:05:16,212 --> 01:05:16,312 [Speaker 0]
+Yeah. 
+
+01:05:16,672 --> 01:05:24,272 [Speaker 1]
+And because of the speed of what-- Like, what we're selling now is outcomes, not time. 
+
+01:05:25,012 --> 01:05:25,152 [Speaker 0]
+Yeah. 
+
+01:05:25,672 --> 01:05:38,972 [Speaker 1]
+So the results of the work, we could think that it's going to take us 30 days to get here, but if Ranger and the AI, you give it some input and it gives a solution that says, "I can do this, you know, right now," 
+
+01:05:40,212 --> 01:05:42,172 [Speaker 1]
+that totally changes our timeframe. 
+
+01:05:42,772 --> 01:05:43,632 [Speaker 0]
+Yeah, I see that. 
+
+01:05:43,872 --> 01:05:48,492 [Speaker 1]
+So the timeframe when it comes to kind of deciding what to do, 
+
+01:05:49,552 --> 01:05:49,972 [Speaker 1]
+it's-- 
+
+01:05:51,012 --> 01:05:53,992 [Speaker 1]
+it very rarely, Greg, has it slower than 
+
+01:05:55,152 --> 01:06:02,432 [Speaker 1]
+I anticipate. Most of the time it's faster. So I showed you all of this because my, uh, yes, what I did yesterday- 
+
+01:06:03,232 --> 01:06:03,372 [Speaker 0]
+Yeah 
+
+01:06:03,372 --> 01:06:09,652 [Speaker 1]
+... because my goal from the two hours I spent was to get kind of a specification, not a working prototype. 
+
+01:06:10,872 --> 01:06:11,192 [Speaker 1]
+And it just- 
+
+01:06:11,252 --> 01:06:12,212 [Speaker 0]
+Yeah, it's pretty amazing 
+
+01:06:12,212 --> 01:06:18,872 [Speaker 1]
+... it just produced the prototype. So I didn't ask it to produce software with nav over here and all this stuff. 
+
+01:06:19,492 --> 01:06:19,632 [Speaker 0]
+Right. 
+
+01:06:19,832 --> 01:06:20,952 [Speaker 1]
+Just kept adding it. 
+
+01:06:23,872 --> 01:06:26,952 [Speaker 0]
+Well, it's pretty phenomenal, to be honest with you. Um, 
+
+01:06:29,192 --> 01:07:00,208 [Speaker 0]
+so I'm going to take this then and, uh, we'll get this up. We'll get it a, we'll get a written, you know, I'll send you an approval notice and, uh, we can just get ready to get started. Um, I've got a little bit of traveling I've got to do this week. Um, but, you know, like you said, it doesn't really matter where we are and, um, and I'm gonna get John David to kind of be the lead on this, on this for us, so, um, so that he can, you know, continue his, his learning experience. Um... 
+
+01:07:00,228 --> 01:07:11,288 [Speaker 1]
+I will email this to you right after the call, and I know, John David, we-- you've been quiet the whole time, and your dad asked, uh, said you had some questions. I'm happy to answer any questions if you want to talk through them. 
+
+01:07:17,048 --> 01:07:18,128 [Speaker 0]
+JD, you may be muted. 
+
+01:07:28,068 --> 01:07:28,848 [Speaker 1]
+John David, you there? 
+
+01:07:30,408 --> 01:07:31,628 [Speaker 1]
+You might be doing something else. 
+
+01:07:32,368 --> 01:07:35,388 [Speaker 0]
+Hmm. I think he, uh, could be. 
+
+01:07:36,748 --> 01:07:37,848 [Speaker 0]
+I know he's been listening. 
+
+01:07:38,788 --> 01:07:42,028 [Speaker 1]
+When does, uh, when does Avi come back or restart? 
+
+01:07:42,588 --> 01:07:57,548 [Speaker 0]
+Oh, he had delay. He's gonna get back on. Um, he's ac- sort of already done it. Um, I've got a, uh, we finally came to an agreement on pricing and stuff, and I gotta ship him some money. So, um, we're gonna get that restarted. Um, you know, it's a, it's been a, 
+
+01:07:58,768 --> 01:08:26,188 [Speaker 0]
+it's been hard for us to kind of swallow. For this same reason at this conversation, it's been hard for us to swallow. So, so what we're try-- what we've been trying to do is figure out, you know, how do we create value around, you know, Avi and what he's so good at, but not, you know, this isn't the old days, right? We're not building a SaaS product. Um, and so he-- the, the interim job that he had was working for a, a, an agentic company. 
+
+01:08:26,528 --> 01:08:26,848 [Speaker 1]
+Mm-hmm. 
+
+01:08:26,988 --> 01:08:40,668 [Speaker 0]
+Um, and so he's got a lot of skills and a lot of things that he, you know, we didn't even know about, and he's put together some really interesting stuff for us to look at, uh, mostly focused on the, on the F3 side, on, on the, the FEMA side. 
+
+01:08:40,948 --> 01:08:41,168 [Speaker 1]
+Mm-hmm. 
+
+01:08:41,328 --> 01:08:51,748 [Speaker 0]
+Um, and so we've been not hesitant, but just trying to sort it out, and it's a little bit of a faithful decision just because when you get down to deciding, you know, 
+
+01:08:52,887 --> 01:09:13,628 [Speaker 0]
+we've got X number of, of dollars and we've got a, you know, per month, and while we're building, you know, we gotta be able to afford that. And so that's been, that's been more the trouble than kind of what he's been doing. But that said, he's been doing it, I'll say part-time for the last, you know, 60 days or so. Not, well, maybe not even quite that, maybe 45 days. 
+
+01:09:14,768 --> 01:09:19,428 [Speaker 0]
+Um, but he should be back full-time, um, probably by the end of the month. 
+
+01:09:20,468 --> 01:09:34,548 [Speaker 1]
+Well, with our engineering team, um, you know, the, the call yesterday with Steven was when I showed him that map and all that stuff, he thought that I was spending tons of time on that. He didn't even realize how fast this is moving. 
+
+01:09:35,308 --> 01:09:36,148 [Speaker 0]
+It's really amazing. 
+
+01:09:36,208 --> 01:10:05,848 [Speaker 1]
+Our data engineers now with our Codex, once they really got pushed into it on the, on the code, on the, on the requirement side of it, the way that... Like, I'm doing all the, the prototyping work with the market. So I, I d- I do it with Ranger. Ranger knows our customers. I give him feedback. I say, "Hey, I have calls with users," and they talk about, "Yes, I like this. No, I don't like that." We record it. Ranger interprets it. Ranger creates the updated code same day. 
+
+01:10:07,268 --> 01:10:07,468 [Speaker 0]
+Wow. 
+
+01:10:07,468 --> 01:10:27,148 [Speaker 1]
+He, he creates a handoff document in Markdown. So I'll, I'll, I'll share a folder in a Confluence file, and I have nine Markdown files with everything to do. Leonardo then has, has his Codex agent interprets that, reads that, and it pulls it all into Jira and it creates all the tickets. 
+
+01:10:28,328 --> 01:10:28,908 [Speaker 0]
+Wow. 
+
+01:10:28,908 --> 01:10:46,948 [Speaker 1]
+And so then, and then they do the testing. So they've put their own Codex within the engineering flow. So the abil- so there's multiple steps, but the ability to iterate comes from, you know, myself working with customers and, and, and Rob 
+
+01:10:48,248 --> 01:11:06,688 [Speaker 1]
+and, and, and Ranger and asking them. And we all have a seat at the table. Um, we run it here, I push it, then the agents push it to the engineering team, and we can go from idea to tickets in Jira for the real engineers to bang out, you know, in a day. 
+
+01:11:08,488 --> 01:11:12,228 [Speaker 1]
+And that used to take a long time with a lot of people. 
+
+01:11:13,288 --> 01:11:15,448 [Speaker 1]
+And so you've got to have the engineers- 
+
+01:11:15,448 --> 01:11:15,608 [Speaker 0]
+[laughs] 
+
+01:11:15,608 --> 01:11:22,928 [Speaker 1]
+... but I realize the coder types, Greg, are the, the fingers on the keyboard, they're, you know, 
+
+01:11:24,068 --> 01:11:27,088 [Speaker 1]
+I'm now the product guy. Like, all of the roles are blurring. 
+
+01:11:28,368 --> 01:11:43,448 [Speaker 1]
+Sales, marketing, product, engineering, front end, back end, it's all blurring, and you can do all of it. So, but thinker types, I think you should be leading it, and inst- in the old days, you'd have to ask them all kinds of questions and you have to go in there and look at the code base. 
+
+01:11:43,908 --> 01:11:43,948 [Speaker 0]
+Right. 
+
+01:11:43,948 --> 01:11:55,648 [Speaker 1]
+But once you get these agents in here, I would recommend that you, like we did with Rangers, we build an agent for you, and that agent's responsibility is converting CoverMe 2.0 to 3.0. 
+
+01:11:56,528 --> 01:11:57,208 [Speaker 0]
+Wow. 
+
+01:11:57,208 --> 01:12:33,428 [Speaker 1]
+So you create the product manager agent. You impart all of your intelligence about and your knowledge why you created the product, what the data does, how it works, all the 20 years of your work, and, and, and delivering it to all of the different customer types. And we put all that in an agent so we know, so we're translating the intelligence that Ranger produces about your market and your product. You transfer that to your own agent, then you start working with that agent directly, just like we've done. That agent start-- is working with Avi and the rest of the engineers and JD. 
+
+01:12:34,168 --> 01:13:23,728 [Speaker 0]
+Okay. All right. I'm, I'm on it. Um, like I said, all I gotta do is really just kind of figure out the money and just get it approved. Um, obviously, this isn't like... The, the, this oughta be fine. We oughta be able to blow, blow through this pretty quick. Um, and so hopefully I'll get you an answer here in the next either few hours or probably no later than tomorrow morning. Um, I am flying this afternoon, but I'll try to get all of this out the door, um, before I leave. Um, and then we can get... We've got something else we're working on too for somebody else, and, um, and we've got a new, new contract on that. And so we're trying to juggle a couple of new things and see how that fits in this. And if we had something like this, how would we be able to work on that, generate more cash, spend it, you know, you... It's just a... 
+
+01:13:25,308 --> 01:13:30,988 [Speaker 0]
+It's like starting over again, but with, you know, a lifetime of experience under my belt. 
+
+01:13:31,388 --> 01:13:32,528 [Speaker 1]
+Mm-hmm. 
+
+01:13:32,548 --> 01:13:33,408 [Speaker 0]
+That's what it feels like. 
+
+01:13:33,908 --> 01:13:34,088 [Speaker 1]
+Cool. 
+
+01:13:35,228 --> 01:13:41,108 [Speaker 1]
+All right. Well, look, if you, um, you know, if you move forward with this, I'm excited about it. Um- 
+
+01:13:41,248 --> 01:13:51,168 [Speaker 0]
+Well, we, we, we, we no doubt will, Jim, in one way or another, and it, it may, it may take me an extra couple weeks to find the money, but, but we're gonna, we're gonna do this, and I'm looking forward to it. 
+
+01:13:51,508 --> 01:13:56,068 [Speaker 1]
+All right. Cool. All right. Thanks. Good to talk to you as always, um, and I'll shoot this over. 
+
+01:13:56,708 --> 01:13:57,208 [Speaker 0]
+Thank you. 
+
+01:13:57,648 --> 01:13:58,768 [Speaker 1]
+You're welcome. Take care. 
+
+01:13:58,808 --> 01:13:59,308 [Speaker 0]
+All right. 
+
+01:13:59,308 --> 01:13:59,588 [Speaker 1]
+Bye, JD. 
+
+01:13:59,608 --> 01:14:00,388 [Speaker 0]
+Thank you. Bye-bye.

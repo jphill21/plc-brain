@@ -1,0 +1,327 @@
+<title>GovBox</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="GovBox helps companies win government contracts: AI agents that read the market, people who hold the relationships.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,800;125,900&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: wordmark bar, left-set hero with a capability-statement fact block, a ledger of the seven-stage capture chain, an agents/people split, three engagement levels, and a dark contact band. */
+:root {
+  --paper: #F1F3F1;
+  --panel: #E4E8E6;
+  --ink: #111A22;
+  --muted: #4A5863;
+  --rule: #C9D0CE;
+  --signal: #E3A41B;      /* manila / packing-tape amber: fills and marks, never body text */
+  --on-signal: #111A22;
+  --band: #111A22;
+  --on-band: #EEF1F0;
+  --band-muted: #9DAAB2;
+  --band-rule: #26343F;
+
+  --display: "Archivo", "Arial Black", "Helvetica Neue", Arial, sans-serif;
+  --body: "Public Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+  --step--1: 0.8125rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.3rem;
+  --step-2: clamp(1.6rem, 1.2rem + 1.6vw, 2.2rem);
+  --step-3: clamp(2.4rem, 1.4rem + 4.2vw, 4.6rem);
+  --max: 72rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0E151B; --panel: #16212A; --ink: #E8ECEB; --muted: #A3B0B8; --rule: #26343F;
+    --signal: #F0B43A; --on-signal: #0E151B; --band: #070C10; --on-band: #EEF1F0; --band-muted: #93A1AA; --band-rule: #1E2A33;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0E151B; --panel: #16212A; --ink: #E8ECEB; --muted: #A3B0B8; --rule: #26343F;
+  --signal: #F0B43A; --on-signal: #0E151B; --band: #070C10; --on-band: #EEF1F0; --band-muted: #93A1AA; --band-rule: #1E2A33;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: var(--step-0);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap {
+  max-width: var(--max);
+  margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+@media (min-width: 700px) {
+  .wrap { padding-left: max(40px, env(safe-area-inset-left, 0px)); padding-right: max(40px, env(safe-area-inset-right, 0px)); }
+}
+h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; }
+.label {
+  font-family: var(--mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Header */
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; }
+.mark { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; }
+.mark svg { width: 30px; height: 30px; flex: none; }
+.mark span { font-family: var(--display); font-weight: 900; font-stretch: 125%; font-size: 1.35rem; letter-spacing: -0.01em; }
+nav { display: flex; gap: 1.5rem; }
+nav a { text-decoration: none; font-weight: 500; font-size: 0.95rem; color: var(--muted); }
+nav a:hover { color: var(--ink); }
+@media (max-width: 620px) { nav .hide-sm { display: none; } }
+
+/* Hero */
+.hero .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: end;
+  padding-block: clamp(3rem, 8vw, 6.5rem) clamp(3rem, 7vw, 5.5rem);
+  border-bottom: 1px solid var(--rule);
+}
+@media (max-width: 860px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); } }
+.hero h1 { font-size: var(--step-3); font-weight: 900; font-stretch: 125%; letter-spacing: -0.02em; }
+.hero h1 em { font-style: normal; background: linear-gradient(transparent 62%, var(--signal) 62%, var(--signal) 92%, transparent 92%); padding-inline: 0.04em; }
+.hero .lede { margin-top: 1.5rem; max-width: 36rem; font-size: var(--step-1); line-height: 1.5; color: var(--muted); }
+.btn {
+  display: inline-block; margin-top: 2rem;
+  background: var(--signal); color: var(--on-signal);
+  font-family: var(--display); font-weight: 800; font-stretch: 112%; font-size: 1rem;
+  text-decoration: none; padding: 0.95rem 1.4rem; border-radius: 2px;
+  transition: transform 120ms ease;
+}
+.btn:hover { transform: translateY(-2px); }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:hover { transform: none; } }
+
+.facts { border: 1.5px solid var(--ink); background: var(--panel); min-width: 0; }
+.facts-head { display: flex; justify-content: space-between; gap: 1rem; padding: 0.7rem 1rem; border-bottom: 1.5px solid var(--ink); }
+.facts-head .label { color: var(--ink); font-weight: 500; }
+.facts dl { margin: 0; }
+.facts div { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1rem; padding: 0.8rem 1rem; border-bottom: 1px solid var(--rule); }
+.facts div:last-child { border-bottom: 0; }
+.facts dt { font-family: var(--mono); font-size: var(--step--1); color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; padding-top: 0.15rem; }
+.facts dd { margin: 0; font-weight: 500; line-height: 1.45; }
+@media (max-width: 420px) { .facts div { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; } }
+
+/* Sections */
+section.block .wrap { padding-block: clamp(3.5rem, 8vw, 6rem); }
+section.block + section.block .wrap { border-top: 1px solid var(--rule); }
+.section-head { display: grid; gap: 0.75rem; margin-bottom: clamp(2rem, 4vw, 3rem); max-width: 42rem; }
+.section-head h2 { font-size: var(--step-2); font-weight: 800; font-stretch: 112%; letter-spacing: -0.01em; }
+.section-head p { color: var(--muted); }
+
+/* Capture chain ledger */
+.chain { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--ink); }
+.chain li {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 15rem) minmax(0, 1fr);
+  gap: 1rem 2rem;
+  padding: 1.35rem 0;
+  border-bottom: 1px solid var(--rule);
+  align-items: baseline;
+}
+.chain .num { font-family: var(--mono); font-size: var(--step--1); color: var(--muted); }
+.chain h3 { font-size: 1.2rem; font-weight: 800; font-stretch: 112%; }
+.chain p { color: var(--muted); max-width: 40rem; }
+.chain li.first h3::after {
+  content: "Start here"; margin-left: 0.6rem; vertical-align: 0.15em;
+  font-family: var(--mono); font-weight: 500; font-stretch: 100%; font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase;
+  background: var(--signal); color: var(--on-signal); padding: 0.15rem 0.45rem; border-radius: 2px; white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .chain li { grid-template-columns: 2.5rem minmax(0, 1fr); }
+  .chain li p { grid-column: 2; }
+}
+
+/* Agents and people */
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border: 1.5px solid var(--ink); }
+@media (max-width: 760px) { .split { grid-template-columns: minmax(0, 1fr); } }
+.split > div { padding: clamp(1.25rem, 3vw, 2rem); min-width: 0; }
+.split > div + div { border-left: 1.5px solid var(--ink); background: var(--panel); }
+@media (max-width: 760px) { .split > div + div { border-left: 0; border-top: 1.5px solid var(--ink); } }
+.split h3 { font-size: 1.35rem; font-weight: 800; font-stretch: 112%; margin-top: 0.5rem; }
+.split ul { margin: 1.25rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.6rem; }
+.split li { padding-left: 1.4rem; position: relative; }
+.split li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 0.6rem; height: 0.6rem; border: 2px solid var(--ink); }
+.split > div + div li::before { background: var(--signal); }
+
+/* Engagement levels */
+.tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1.5px solid var(--ink); }
+@media (max-width: 860px) { .tiers { grid-template-columns: minmax(0, 1fr); } }
+.tier { padding: 1.5rem 1.5rem 1.5rem 0; display: grid; gap: 0.75rem; align-content: start; min-width: 0; }
+.tier + .tier { padding-left: 1.5rem; border-left: 1px solid var(--rule); }
+@media (max-width: 860px) {
+  .tier, .tier + .tier { padding: 1.5rem 0; border-left: 0; border-bottom: 1px solid var(--rule); }
+}
+.tier h3 { font-size: 1.5rem; font-weight: 900; font-stretch: 125%; }
+.tier .what { font-weight: 600; }
+.tier p:not(.what) { color: var(--muted); }
+
+/* Contact band */
+.contact { background: var(--band); color: var(--on-band); }
+.contact .wrap { padding-block: clamp(3.5rem, 8vw, 6rem); display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: end; }
+@media (max-width: 760px) { .contact .wrap { grid-template-columns: minmax(0, 1fr); } }
+.contact h2 { font-size: var(--step-2); font-weight: 900; font-stretch: 125%; letter-spacing: -0.01em; }
+.contact p { margin-top: 1rem; color: var(--band-muted); max-width: 32rem; }
+.contact .label { color: var(--band-muted); }
+.contact address { font-style: normal; margin-top: 0.5rem; line-height: 1.55; }
+.contact .addr { border-left: 3px solid var(--signal); padding-left: 1.25rem; }
+
+footer { background: var(--band); color: var(--band-muted); }
+footer .wrap { border-top: 1px solid var(--band-rule); padding-block: 1.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; font-size: 0.875rem; }
+</style>
+
+<header>
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="GovBox home">
+      <svg viewBox="0 0 30 30" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="27" height="27" fill="none" stroke="currentColor" stroke-width="3"/>
+        <rect x="15" y="15" width="13.5" height="13.5" fill="var(--signal)"/>
+        <rect x="15" y="15" width="13.5" height="13.5" fill="none" stroke="currentColor" stroke-width="3"/>
+      </svg>
+      <span>GovBox</span>
+    </a>
+    <nav aria-label="Main">
+      <a class="hide-sm" href="#what">What we do</a>
+      <a class="hide-sm" href="#levels">Ways to work with us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>We help companies win <em>government</em> contracts.</h1>
+        <p class="lede">Our agents read every solicitation, award, budget document and protest. Our people handle the relationships and make the calls. You hear about the opportunity before the RFP drops.</p>
+        <a class="btn" href="#contact">Start a conversation</a>
+      </div>
+      <aside class="facts" aria-label="GovBox at a glance">
+        <div class="facts-head"><span class="label">GovBox</span><span class="label">At a glance</span></div>
+        <dl>
+          <div><dt>Buyers</dt><dd>Federal agencies, state governments, primes</dd></div>
+          <div><dt>Covers</dt><dd>Registration through post-award</dd></div>
+          <div><dt>Based</dt><dd>Hoover, Alabama</dd></div>
+          <div><dt>Entity</dt><dd>Trade name of Phillips Land and Capital, LLC</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block" id="what">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">What we do</span>
+        <h2>Every stage of a government sale, from registration to recompete.</h2>
+      </div>
+      <ol class="chain">
+        <li class="first"><span class="num">01</span><h3>Registration</h3><p>SAM.gov and UEI, NAICS and PSC fit, small-business certifications (8(a), WOSB, SDVOSB, HUBZone), state vendor lists, and a path to a GSA Schedule or contract vehicle. You get a readiness score.</p></li>
+        <li><span class="num">02</span><h3>Opportunity radar</h3><p>Daily scans of SAM.gov, state portals, forecasts, budget justifications and RFIs, scored against what you do. Alerts come before the RFP.</p></li>
+        <li><span class="num">03</span><h3>Agency profiles</h3><p>Buyers, incumbents, contract expirations, spend trends, and the problems agencies describe in hearings, IG reports and strategic plans.</p></li>
+        <li><span class="num">04</span><h3>Competitors and teaming</h3><p>Who wins where, at what price, and with whom. We suggest primes, subs and HUBZone partners and draft the introduction.</p></li>
+        <li><span class="num">05</span><h3>Shaping</h3><p>White papers, capability statements and RFI responses for each agency, written in your voice.</p></li>
+        <li><span class="num">06</span><h3>Proposals</h3><p>A compliance matrix from the RFP in minutes, first drafts from your past performance, red-team reviews scored the way evaluators score, and pricing benchmarks.</p></li>
+        <li><span class="num">07</span><h3>Post-award</h3><p>Debrief analysis, recompete dates, and task orders on the vehicles you hold.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">Who does what</span>
+        <h2>Agents do the reading. People make the decisions.</h2>
+      </div>
+      <div class="split">
+        <div>
+          <span class="label">Agents</span>
+          <h3>One shared library of the market</h3>
+          <ul>
+            <li>Solicitations, awards and forecasts</li>
+            <li>Budget documents and justifications</li>
+            <li>Protests, IG reports and hearings</li>
+            <li>Agency strategic plans</li>
+            <li>Drafts, matrices and alerts built from all of it</li>
+          </ul>
+        </div>
+        <div>
+          <span class="label">People</span>
+          <h3>Everything that needs judgment</h3>
+          <ul>
+            <li>Relationships with buyers and primes</li>
+            <li>Go/no-go on each pursuit</li>
+            <li>Pricing strategy</li>
+            <li>Final sign-off on every proposal</li>
+            <li>Ethics and procurement-integrity rules</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="levels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">Ways to work with us</span>
+        <h2>Three levels.</h2>
+      </div>
+      <div class="tiers">
+        <div class="tier">
+          <span class="label">Subscription</span>
+          <h3>Silver</h3>
+          <p class="what">The intel platform, self-serve.</p>
+          <p>Opportunity radar, agency profiles and alerts on your own dashboard. Billed monthly.</p>
+        </div>
+        <div class="tier">
+          <span class="label">Per pursuit</span>
+          <h3>Gold</h3>
+          <p class="what">Capture done for you.</p>
+          <p>A capture package and shaping content for each opportunity you go after.</p>
+        </div>
+        <div class="tier">
+          <span class="label">Dedicated</span>
+          <h3>Platinum</h3>
+          <p class="what">Your own capture lead.</p>
+          <p>A dedicated capture lead plus the full agent stack. Success fees where the rules allow.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="label">Design partners</span>
+      <h2>We're signing three to five design-partner clients.</h2>
+      <p>A 90-day pilot in one lane: one agency set or one state. Tell us what you sell and who you want to sell it to.</p>
+    </div>
+    <div class="addr">
+      <span class="label">Office</span>
+      <address>GovBox<br>508 Mineral Trace, Suite 101<br>Hoover, AL 35244</address>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>GovBox is a trade name of Phillips Land and Capital, LLC.</span>
+    <span>© 2026 Phillips Land and Capital, LLC</span>
+  </div>
+</footer>

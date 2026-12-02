@@ -1,0 +1,482 @@
+[00:00:27] Gregg Phillips: Hey, can you hear me? I don't know if it's me or you. Hey, that's better. What's up? Okay, I'm gonna turn the notes on here.
+[00:00:50] mic: Um.
+[00:01:08] Other speaker: All right,
+[00:01:13] Gregg Phillips: It should tell you if it's going. Are you doing-- are you doing the Gemini notes, or are you doing the other app? I wonder if we should go ahead and do the Gemini notes, too. Well, this one just to be sure we get it.
+[00:01:30] John David Phillips: Quill doesn't
+[00:01:30] Gregg Phillips: Let me-- look.
+[00:01:32] John David Phillips: tell you that you're recording.
+[00:01:36] Gregg Phillips: It does not. OK, well, that's interesting.
+[00:01:38] John David Phillips: So you gotta, I gotta now.
+[00:01:40] system: Did you see it?
+[00:01:41] Gregg Phillips: Did you see it has an enterprise version of it?
+[00:01:46] Other speaker: Yeah, but I have it for the next 30 days.
+[00:01:47] system: And we did.
+[00:01:50] Gregg Phillips: Great. OK.
+[00:01:54] mic: At least.
+[00:01:54] John David Phillips: I don't know.
+[00:01:54] system: All right.
+[00:01:56] Other speaker: It works for me right.
+[00:01:59] Gregg Phillips: All right, I'm just going to turn on the notes then here. And then we'll just kind of get started, all right, and try to get into-- we'll try to do this consistent with the layout that we talked about, or that you sent me yesterday. OK. All right. So this is the first of our-- what do we call on this type of call, kind of?
+[00:02:35] Other speaker: I guess I don't know what they called it, but like just like a daily kind of.
+[00:02:41] Gregg Phillips: Do you want to-- do you want to daily catch up or daily update or something? OK.
+[00:02:49] Other speaker: It's really good.
+[00:02:50] Gregg Phillips: This is an internal meeting that's a daily update of all of the working. projects that we have And so this is me and Greg and John David. And we will, you know, maybe get Taylor on it later, tell him or something. But right now it's just going to be us. All right, so let's take, let's do Okay -, let's handle this kind of like a stand up where we have the agenda
+[00:03:18] mic: Well, you know, we have the children and the.
+[00:03:21] Gregg Phillips: and we talk about whatever each of the things. And then if there's something bigger we need to discuss, like we need to have an hour long conversation about F3, then we'll get on a separate call for that. But let's keep this daily update as a daily update and just kind of go through it and make notes of what and we have other things to talk about or somebody has something else to deliver into the system. So Jady, I think the best way to do this is to let you kind of manage this, kind of be the project lead on this. Since you're the one pulling all the, you know, all the notes and transcripts and all that kind of stuff together. So let's just go with that and we'll do our best with it, just knowing that probably this week is going to be a little bit clunky. but we'll get into a better grip. and we'll get a little bit of a growth on this, but we just have to be consistent. If we don't do it every day, we - well, at first we probably should do it every day. But we need to do it as often as we can at a particular time. So if this time works at noon, you know, that's fine. You know, I probably think we should probably move it earlier in the morning, maybe at eight o'clock or something. We could decide if you like a 15-20 minute call. But I'll just - I'll just see to your - I'll just let you run it and you just tell me when you want to do it. The only thing I have to avoid is that 8.30 call that I have every day with Taylor and Catherine. And you can on there sometimes as well. But we need to start getting those notes into this as well, because sometimes we talk about things on that call that also fit in here. Like we'll be talking about technical builds on that call that might affect F30. Or something like
+[00:05:17] mic: Yeah. I mean, I don't know.
+[00:05:18] Gregg Phillips: that.
+[00:05:20] John David Phillips: Because that's like more covering the intent. Like I mean, I don't think so.
+[00:05:26] mic: I don't think so.
+[00:05:31] Gregg Phillips: Well, I'll just bring over anything that I did. Like if we're talking about F30 is the only one that comes to mind right now, because we're building that LLM for that's a female assistant. That's gonna have a decent conversation in F3. Although probably on here what we should be talking about is, you know, kind of the marketing side of it, signing up partners, plans for, you know, how we're going to do what we're going to do. And then we've got grown stuff. Okay. All right. I'm with you. All right. So I'll just let you start from here. from here. And let's just go down that agenda as it, as it laid it out. Or do you want this call to be talking about that agenda and getting it refined?
+[00:06:35] John David Phillips: Yeah.
+[00:06:35] Gregg Phillips: Or, and then we, it produces a daily agenda or something like that.
+[00:06:41] John David Phillips: Yeah, I think we just go through this and then, I mean, as, I mean, because a lot of things are just like one kind of thing.
+[00:06:48] mic: INAUDIBLE
+[00:06:50] Gregg Phillips: Okay.
+[00:06:56] Other speaker: And then like some of this is just like kind of how we should do it. So I don't want to talk about it.
+[00:07:08] John David Phillips: It does say for the first like two to three weeks or
+[00:07:10] system: Okay.
+[00:07:13] Other speaker: pick two to three for the first couple weeks where it's like kind of wanting you to do like brain dumps. So like your network from in my Like who you know in DC FEMA state emergency management, VA health systems, who could open the doors for which clients.
+[00:07:36] John David Phillips: I mean, that's, you don't, I mean, kind of.
+[00:07:40] system: Yeah.
+[00:07:42] Gregg Phillips: Yeah. Cause that's, that's part of that. That's actually, that's part of the handoff. That's part of the handoff that I think that the relationships that I think is one of the most important things we can get out of this.
+[00:07:54] John David Phillips: And then maybe like separately you do like a story like 10 to 15 and we can do it now or like us like a cover me case, you F3 for all of the things that kind of you own.
+[00:08:16] Other speaker: That way kind of understand what the background is on those.
+[00:08:26] Gregg Phillips: And then, and then we can add in any like new things. If there are any, like, like, um, how I want to construct this. Yeah. Okay. I'm with you on that. I think that's a good, I think that's a good idea.
+[00:08:38] John David Phillips: I mean, this is,
+[00:08:39] Gregg Phillips: So one of the best
+[00:08:41] John David Phillips: I've structured this now to be like
+[00:08:45] Other speaker: for Phillips land and capital.
+[00:08:49] John David Phillips: So like this is everything and not that cover me is gonna live under that, but like it's gonna be a good thing. if this entity like Dovebox or whatever is gonna be doing business as like the business development for those, I don't know just so it understands the connections of like a cover me versus
+[00:09:09] Other speaker: a shingle X or ARP I like the same. I mean, on the level of like business development, I guess they're gonna be on the same level, There's different. access I guess to cover me and like what we can do with cover me case you and there is any other things because
+[00:09:33] mic: you own.
+[00:09:37] Other speaker: If that makes sense.
+[00:09:39] John David Phillips: So yeah, I guess just getting some time for you to do like.
+[00:09:44] Other speaker: The story and status of each of those.
+[00:09:48] Gregg Phillips: Well, I think what I'd like to do is I'd like to put this on my calendar. Then to just start tomorrow or today. I can start today. And I can just start doing them. We're not talking about that much time, right? And I can just take notes and talk about them and kind of where they started, who's been involved, you know, how I,
+[00:10:11] John David Phillips: you can directly do that on just like your phone's recording capability.
+[00:10:18] Other speaker: Like just hit the record button and just talk to it for 10 minutes. Like this is how Cumberbree started.
+[00:10:24] John David Phillips: This is how Caseview started.
+[00:10:25] system: yeah.
+[00:10:26] John David Phillips: Well, this is how Caseview started and then this is how Cumberbree started because of Caseview.
+[00:10:30] Other speaker: And then,
+[00:10:31] Gregg Phillips: Yeah.
+[00:10:32] John David Phillips: are you ready?
+[00:10:32] Other speaker: You can include Clark if you want at 3.
+[00:10:37] system: Well,
+[00:10:37] Gregg Phillips: well, I think one thing that would be helpful to me, always is helpful to me is putting a deadline on this. So I think what we ought to do is we ought to say, okay, we want what is today Tuesday or Wednesday? Wednesday? Why don't we just say I want to have all the initial ones done by Friday. And then what we can do is we can you and the you and the AI and come up with like additional Questions. Okay. I've got more questions about cover me or I've got more questions about this. And then, so we spend these, let's just say the next week through Friday, doing that, then over the weekend, let it kind of analyze it, analyze the market and whatever, and then come back and ask me additional questions about kind of my, my thoughts about, you know, answer the questions as best I can.
+[00:11:36] mic: the primary, the end of the weekend, whether it can be an annual or a significant annual event. And then we can ask the industry questions about Cumberbree. And I think we'll be answering some new questions with us again.
+[00:11:37] Gregg Phillips: And that way by next, next week at this time, next Wednesday, we have the first good part of everything.
+[00:11:47] system: I mean, that makes sense.
+[00:11:51] mic: No, for sure.
+[00:11:54] John David Phillips: It says, also, the relationships behind current deals, such as ARPI, SES, But I think we're going to get to that. I think the thing that really matters is your brain dumps,
+[00:12:11] Other speaker: that's what it's titled in this ad, your brain dumps for work.
+[00:12:20] John David Phillips: Just like the things, I guess, that you physically only touch on a day or a day or so.
+[00:12:27] Gregg Phillips: All right, so what we'll do then is we'll get the initial brain dumps done by Friday, we'll have the system review it over the weekend. And then by next, then next Monday, we'll talk about that. And then by Wednesday, I'll put the modified brain dumps. I'll get the modifications to, or the additions to the brain dumps into, into the system. So a week from today, whatever, whatever that date is, We should have. I'll have all of the stuff. That I can do in the system. Then we can spend the time really starting to build out those markets and, and, you know, and set up, you know, all the funnels and all the things we're going to need to be able to move this forward.
+[00:13:18] John David Phillips: Does access and rules, does Greg read the vault directly or get a summary after each call? I think it'll be
+[00:13:27] Other speaker: before the start, we need to have it set up like kind of that chief of staff thing where you get kind
+[00:13:34] mic: of like
+[00:13:36] Other speaker: a daily update.
+[00:13:37] John David Phillips: Or just kind of like listing out,
+[00:13:39] Gregg Phillips: Yes.
+[00:13:41] John David Phillips: I don't know, and I'd like to get it. It's got like a rudiment in Obsidian.
+[00:13:45] Other speaker: It's got like a rudimentary like dashboard right now with everything that we have.
+[00:13:49] John David Phillips: Going on and I'd like to kind of turn that in.
+[00:13:53] Other speaker: Like as we kind of make this bigger and better, I'd like to
+[00:13:55] Gregg Phillips: Turn it, turn that into a real dashboard.
+[00:13:58] Other speaker: use Obsidian as the database to thing that you could log in and look at.
+[00:14:07] Gregg Phillips: Yeah, we could do, we could use some easy things like softer data box or whatever that are really simple to build or we could just have Claude build it. Yeah, here's what we're wanting to do. Build, build us a dashboard to track all this stuff. But I would, what, what I'd like to do also, Jay, that's not quite on here is to your point about the cheapest staff. I would like to take all of these ideas. And build a chief of staff for the company because I can share that with you. So, you know, you were talking about, well, you don't really use it that much. But I can share that agent with you. So if I build a chief of staff agent, which I already have one, I just need to go in and modify it.
+[00:14:57] John David Phillips: Well, maybe. Because the thing that I'm trying to do here is
+[00:15:04] Other speaker: how Jim has Ranger as basically the redacted.
+[00:15:10] Gregg Phillips: Okay, I've got to drop one second. It's just one minute. Hey, sorry, J. So, okay, sorry.
+[00:16:48] Other speaker: No, so what I was saying is how Jim kind of built Ranger is kind of what my kind of what my idea is here to like have what we're currently
+[00:17:01] John David Phillips: have like one main agent that has been
+[00:17:04] mic: to
+[00:17:04] Other speaker: responding all the agents underneath it. So it kind of is the controller of everything underneath it.
+[00:17:08] system: Okay.
+[00:17:13] Gregg Phillips: I would rather you do that. So what I would suggest you do is just reach out to Jim and just tell him what we're thinking about doing for our company, this company, and just ask him for, you know, 30 minutes to talk about kind of what you do is next steps here. You're gonna put, you're gonna build us a company, we have a family business, company account, or a company that we want to build a ranger like setup for that and just let them just and record it, of course. But I would just say that probably the best thing ever. what you can do while I'm doing these recordings of everything.
+[00:18:02] mic: Yeah,
+[00:18:04] John David Phillips: so going into that, well, client information stays inside its own company folder, re-hanged market data, no, no, no. All right, the main agent and its helpers will need to name the main agent.
+[00:18:20] Other speaker: And then the first three we need to build are intake, which are calls, emails, documents, end of the vault, which is kind of like what we're doing right now. Meeting prep and follow up a brief before each call happens, the notes, tasks, and drafts emails for after.
+[00:18:42] mic: Thank you.
+[00:18:43] John David Phillips: Deadline watch where like SCS has registration clocks, proposal expiring, demo dates, federal fiscal year window.
+[00:18:55] Other speaker: So like an agent will be keeping up with those deadlines.
+[00:19:02] Gregg Phillips: I think we also need a scheduler JD. I think we also should consider doing something like creating a PLC slack account so that all this we can, I just, I want to keep the communication between it all really tight because you could put the agent in the slack account or give the agent access to the slack account
+[00:19:29] Other speaker: Yeah.
+[00:19:30] Gregg Phillips: or give the agent access to the Slack account to put things And then you can put your hands in there to get things and that's easier for me. But I think the more we can set up a, it's named, I think he even has Ranger at Rehinged email for the AI so it can send it to us. But scheduling is absolutely big for me. It may not be for everybody else, but it is for me.
+[00:19:59] John David Phillips: Yeah, like as we think of things that we need, kind of that's kind of I guess that's kind of the idea is that like as we
+[00:20:06] Other speaker: need things, it's like I work with the main agent to build the agent that can kind
+[00:20:12] Gregg Phillips: Another right.
+[00:20:14] Other speaker: a separate part of what our needs are.
+[00:20:14] mic: of take on
+[00:20:18] Gregg Phillips: Yeah, and we're also going to need, this is a, God guess goes without saying, we're going to need a, if we're going to do all this in Claude or whatever, whatever we're going to use. You know, like, I use hyper agent and it accesses Claude, right? So, but if you're doing this and whatever you're doing it in, we probably need a Claude, a Claude company account for all these tokens, because this is not going to be free. I mean, this is going to get this right and to get it really downright and have it work in and have it do, what was that update that I shoot that name thing earlier but...
+[00:21:04] Other speaker: Yeah, I mean, yeah, we're definitely gonna need some of
+[00:21:05] Gregg Phillips: Bye.
+[00:21:08] Other speaker: the money.
+[00:21:11] Gregg Phillips: Yeah, we're going to have to seriously upgrade it. So, let's just put it in a company account and then just have it build the agents underneath that and that way we're keeping, we're kind of keeping an eye on, you know, money. So, we're going to be asking it to build things, right? We're going to be asking it to, you know, build, build, I don't know, making this up, build a map or build a, a, a, a fundraising thing or build a, a sales funnel thing where we connect it to, to email and it just goes out and does it while we're asleep, you know, sends all the emails and so on and so forth. You just think we ought to do the extent we can, we automate as much as we can. And then, you know, and get, and that way we get everybody involved too, right? That way everybody stays up to date on the email. You don't want the detailed email, you know, A and M-A might just want to, you know, we might have an idea agent. And we teach everybody how to use and it's like, hey, I got this great idea for doing And just drop it into the agent and say, Hey, you know,
+[00:22:30] system: you know,
+[00:22:32] Gregg Phillips: whatever, whatever it's called, say, Hey, I've got a, I've got a great idea for, for everybody. And then hand that to the chief of staff and let him, you know, send it off to the idea of builder or keeper or whatever you want to call them. Anyway, I just think there's so many cool things we could do. And if we do this and do this well. You know, some of these deals are going to start generating cash. And the more ideas and things we can come up with, they don't take a lot of time that we can build the app, for example, with the app basically run the business. And if it needs an accountant, an accountant, it builds its accountant. I just, I'm so optimistic that this is a good step.
+[00:23:21] mic: agree.
+[00:23:28] John David Phillips: The next after that would be a gun box feed agent
+[00:23:35] mic: matching sand.gov and
+[00:23:35] Other speaker: find our type opportunities to every company's capabilities and matchmaker deals between our own companies.
+[00:23:48] John David Phillips: Should I think this should the vault into a private gift? Get repository so agents can run on schedule.
+[00:23:57] Gregg Phillips: Yes.
+[00:23:58] John David Phillips: Yeah, because everything's just on my computer right now, but
+[00:24:03] Gregg Phillips: Yeah, we need to have a PLC get, get place to put everything.
+[00:24:11] John David Phillips: Yeah.
+[00:24:13] Gregg Phillips: And we need to make decisions like if we build things, okay, we're going to use digital ocean and we're going to use this. So that we always know that we're doing the same thing that we can open up one account at digital ocean and have, but you know, folders underneath there for each of the apps that And this is what we're going to do with the app. And if it comes to something that it needs that we don't have, like, like re-send is a great email system for all of this. And, you know, I really like it, but there are lots of others. So we just tell it when you, when you come across something that you, that you need, let's make a tell the chief of staff, we want to make a decision as a, as a group on whether we're going, whether we're going to use as the The base products so that we always know, okay, we're going to do it. And if we end up being something that we don't have on the list, then we make a decision, we add it to the list and we go, and it knows in the future, whatever you need, email, go do this. Really what we're building here is a company full of agent employees. And if we do this right, it's going to be, I mean, we're going to, you know, it gives us a way to explore ideas. Like, you know, you come up with an idea to do something. Like, I was thinking earlier today, you know, if we just came up with a Take all of that USA.gov type data and put it into...
+[00:26:08] system: a...
+[00:26:10] Gregg Phillips: put it into something that people could sign up for, go a micro site or something like that. That you can just go look through. We can train people to go look every day and see where things are. And hey, if you like something on here and you're not quite ready, call us. We'll help you. And we do it as prospecting and we just update it every day or send out a newsletter that says, Here's the deals of the day in technology or something like that.
+[00:26:38] John David Phillips: Yeah.
+[00:26:41] mic: Yeah. For sure.
+[00:26:46] John David Phillips: All right. This business structure piece, because I've tried to kind of--
+[00:26:57] system: INAUDIBLE
+[00:26:59] John David Phillips: I told it about how Phillip's Land Capital will be kind of the umbrella for all of
+[00:27:05] mic: this.
+[00:27:05] Other speaker: But then I also-- I kind of mentioned how Godbox would be related and plans to being the DBA for that.
+[00:27:14] system: Yeah.
+[00:27:16] John David Phillips: It just wants to-- I guess, is Godbox formally set up as a DBA yet, if not in the final?
+[00:27:21] Gregg Phillips: I don't think so, dude.
+[00:27:22] mic: INAUDIBLE
+[00:27:25] Gregg Phillips: Did we do that?
+[00:27:27] Other speaker: So I mean, I just don't know where--
+[00:27:30] John David Phillips: like, does Godbox already still technically exist somewhere or wherever.
+[00:27:34] Gregg Phillips: No, no, it does not. I checked on that last week. I double checked on it. It does not. It was in Texas, but it's not registering.
+[00:27:47] Other speaker: So we need to hear that.
+[00:27:52] John David Phillips: Do-- and then, like, will everything we do run through Godbox? do we need to set up a commercial line?
+[00:28:00] Gregg Phillips: I think the God Box stuff runs through God Box, like purchasing related things and all of these contracts where we're helping people with their deals, like Bert's thing and like Stinglx, the ARPI stuff, all of that. that all. And what you call it?
+[00:28:30] John David Phillips: Yeah, pretty much everything listed right here, like ARPI, Schuylix,
+[00:28:35] Gregg Phillips: Yeah, it's missing Joel's deal, dude.
+[00:28:42] John David Phillips: Oh, that's got down here is--
+[00:28:47] Gregg Phillips: Oh, yeah, sure does.
+[00:28:53] John David Phillips: But yes, Godbox would cover SCS.
+[00:28:57] Other speaker: Or yeah. So, all right.
+[00:28:59] mic: That's all right.
+[00:29:03] John David Phillips: And then, for things like United AI,
+[00:29:06] Other speaker: is that just still playing capital? And then like
+[00:29:11] Gregg Phillips: Yeah, okay, I need to kind of thank you for some of this. Honestly, I hadn't thought about all this in a long time. I think this is close. We just need to be sure that I don't screw something up. Like I've got, you
+[00:29:25] John David Phillips: Well, in like for--
+[00:29:26] Gregg Phillips: know, the I got, I got like onward media, for example, for where all of the money goes that comes in through like the websites and stuff, not websites, excuse me, the podcast and all of that stuff.
+[00:29:41] mic: Right.
+[00:29:43] John David Phillips: I mean, yeah.
+[00:29:45] Gregg Phillips: Okay, I need to, this needs to be added to my, my list of things to do. Not only do I need to do all those company things you were talking about, but I need to get, I need to go through this and get this corrected, get this corrected. I'm not corrected, but added to. In other words, I need to go in and say, SCS, here's this, you know, I need to do a kind of a mini version of that list, but for this. Saying who these people are, where they fit and what we're going to be doing for them. Okay. So I need to add that to my list of things to do, my brain down.
+[00:30:26] mic: Well, that's kind of-- yeah.
+[00:30:32] Gregg Phillips: Yeah, you got some of that down here.
+[00:30:34] Other speaker: Right.
+[00:30:41] Gregg Phillips: Maybe what I'll do is go through this and make notes and say and you know just and then I'll send you my notes about it and then you can just work on cleaning this up while I'm working on that other film and you're working on building the initial agent. Chief, Chief Assai.
+[00:30:59] John David Phillips: Yeah, I mean.
+[00:31:02] mic: Yeah. Uh,
+[00:31:12] John David Phillips: All right. It says confirm our but I mean, I guess that's kind of what you're going to do. So like, it's just go through. Yeah. I mean,
+[00:31:19] system: Yeah,
+[00:31:21] Gregg Phillips: yeah, I just need to be sure we have all the contracts and stuff. Like, like I'll give you an example of what happens earlier today. I told you that I'd reach out to Joel.
+[00:31:33] John David Phillips: is with SCS.
+[00:31:35] Gregg Phillips: And I would look for that contract. Joel Dipsick. That's right. Joel Dipsick with that's FDX.
+[00:31:42] John David Phillips: I've already got the contract loaded in here.
+[00:31:46] Other speaker: Really the one he sent us with the 15% deal.
+[00:31:51] John David Phillips: That's already like, so it's aware of that.
+[00:31:55] Gregg Phillips: Yeah, but I don't think I've actually signed it. I think he sent it to me in like a docuSign or something.
+[00:32:04] John David Phillips: Yeah. Um,
+[00:32:17] Gregg Phillips: Okay, I just wrote Joel about that and also asked him for a 15 or 20 minute call to talk about next steps. Joel. Joel, Joel, Joel.
+[00:32:39] John David Phillips: So I've--
+[00:32:40] Gregg Phillips: Where is the, I don't see the actual, I'm gonna write him and just say, hey, Um. All right, let me write him and I'm gonna CC you. Say, let's get this in ink. Yeah, we might need to set up some, um, Phillips landing capital emails. I think I bought, I think I bought the L and C, I can't remember what all I bought.
+[00:33:46] system: Yeah.
+[00:33:57] Gregg Phillips: I just sent him an email and I say, say, do you want it?
+[00:34:00] system: No.
+[00:34:01] Gregg Phillips: We should be good. Is there any other outstanding contracts that you know of?
+[00:34:12] system: Burt's.
+[00:34:14] John David Phillips: Yeah. So we need to get some--
+[00:34:16] Other speaker: yeah, we need to get something--
+[00:34:20] Gregg Phillips: From Burt. Okay, that's on me though, right?
+[00:34:23] John David Phillips: Yeah, and he came by here today. We can talk about it. I guess we'll--
+[00:34:32] Other speaker: let's just keep going, I guess.
+[00:34:39] Gregg Phillips: What was it I need to give him, Jady? Let's get that on the record here. I need to give him the proposed arrangement. Okay, all right, let's put that on. Is this thing, are we gonna get this thing to produce some things to do?
+[00:35:00] John David Phillips: Yeah, that's
+[00:35:00] Gregg Phillips: Because,
+[00:35:01] John David Phillips: kind of what this is for.
+[00:35:03] Gregg Phillips: okay, good. Because I don't, I'll forget that one. I was like-- I had for the last week, so
+[00:35:10] John David Phillips: Uh, so
+[00:35:11] Gregg Phillips: I just wanted to show we get we were as diligent as we can in getting all these, all these deals done.
+[00:35:18] John David Phillips: we have a deal with ARPI, correct?
+[00:35:21] Gregg Phillips: Yeah, and I'll send you the signed copy of that if I haven't done it already.
+[00:35:27] John David Phillips: oh, we have a deal with Schengler.
+[00:35:30] Gregg Phillips: Yes, but we don't have it in the ink, we don't have it in ink yet.
+[00:35:33] Other speaker: Yeah, we are--
+[00:35:35] mic: that's-- yeah,
+[00:35:38] Other speaker: Cloak's kind of irrelevant there.
+[00:35:42] John David Phillips: All hard.
+[00:35:44] Gregg Phillips: We don't have a deal yet there, but that's one that it needs to take the next step. I think Rob wrote me, there was some conversation about us heading out to California, and I may still do that if I can work that out next week. So if you want to go, we can meet with Jim, we can go meet with Allheart, we can meet with Rob, anything you want to do. So, I mean, but again, this is what I'm most comfortable in doing. I am not comfortable. I'm not comfortable in doing what you're doing right this second. The detail, I'll do them if you can just tell me, here's your list of five things you gotta do. And if you don't do them, the company's gonna follow. I will do them. today.
+[00:36:35] John David Phillips: then like I have F3 kind of separated from everything.
+[00:36:41] Gregg Phillips: Yeah, we need to get all of that straightened out too because we can make like the drone related stuff and there's other things in there. It's a 501c3, so it's a non-profit, so we have limits to what we can do, but we can all be on the payroll, for example. Like John David, you're in charge of aerial intelligence. Taylor, you're in charge of something else.
+[00:37:09] mic: I've...
+[00:37:09] Other speaker: I guess needs like a deal with 4 and match.
+[00:37:13] mic: And then
+[00:37:14] Gregg Phillips: Oh, yes.
+[00:37:15] John David Phillips: IT, BRC maybe.
+[00:37:17] Other speaker: And then like maybe that retreat medical thing also ends up in there.
+[00:37:22] Gregg Phillips: Yes.
+[00:37:24] John David Phillips: But then like...
+[00:37:24] Gregg Phillips: I have
+[00:37:24] Other speaker: Hightened...
+[00:37:25] Gregg Phillips: a draft contract from...
+[00:37:29] Other speaker: Right, and I've already given that to this as well.
+[00:37:34] Gregg Phillips: But we have to sign that under F3.
+[00:37:38] John David Phillips: like... Hightened senses...
+[00:37:41] Other speaker: That would more be like maybe... And that... Not that we've even talked to him about this, but like... Hightened senses would fall more under a guvbop.
+[00:37:51] system: Correct.
+[00:37:52] Gregg Phillips: That is exactly right. And you may potentially have people overlap, for example. You may have people providing something to us under F3, maybe even buck, providing something to us under F3, but we're also helping them land deals outside
+[00:38:13] John David Phillips: Yeah.
+[00:38:13] Gregg Phillips: through
+[00:38:13] mic: inaudible
+[00:38:14] Gregg Phillips: Godbugs. So, but those are two... We have to make those be sure those are two separate deals.
+[00:38:20] mic: Yeah.
+[00:38:28] John David Phillips: So we do have a contract with SCS. It's just not signed yet.
+[00:38:32] Gregg Phillips: It only has to be signed, if we do have it agreed.
+[00:38:38] John David Phillips: And then there's like a rehinged deal. A rehinged deal with COVERME is...
+[00:38:47] Other speaker: p ...ending, but then like... We still don't really know how that maybe works with...
+[00:38:54] Gregg Phillips: Yeah.
+[00:38:54] Other speaker: Our larger business development effort.
+[00:38:55] Gregg Phillips: That may be a partnership with Godbugs.
+[00:39:01] Other speaker: Yeah.
+[00:39:02] Gregg Phillips: In other words, in other words, we
+[00:39:04] John David Phillips: And that's kind of what I told this about. It was like...
+[00:39:05] Gregg Phillips: pay...
+[00:39:07] Other speaker: Ideally we'd use rehinged sort of as like our market researcher for all of our BE work, but...
+[00:39:18] system: That's right.
+[00:39:19] Other speaker: I don't know if that actually comes together or not based on what Jim...
+[00:39:22] system: Oh, we...
+[00:39:23] Gregg Phillips: Yeah. I mean, that could get really extensive for us if we use it for everything. You know what I mean? I mean, like paying Jim 8,000 a month on a $12,000 a month deal is not going to work. So, but he's given me some good pricing and I'm comfortable with where we are. Right now, with Tatsin, a few of them. One other deal before I forget. I don't see it on the one with Simeon, the catalyst health.
+[00:40:03] mic: cool.
+[00:40:03] John David Phillips: Yeah, that's right here.
+[00:40:08] Gregg Phillips: That's one that, you know, we got to make, maybe we can find a way to stage these things, Shady, and where they are in our, like this is a stage one, right, or stage two. I've already talked to him about it. We're going to have,
+[00:40:32] John David Phillips: Like...
+[00:40:33] Gregg Phillips: well, this is the kind of thing the chief of staff can do too,
+[00:40:36] John David Phillips: Yeah, like
+[00:40:37] Gregg Phillips: right.
+[00:40:37] John David Phillips: I put health catalyst in there, gave it its website, said Greg knows Simeon Cole. We've got a tentative meeting scheduled for either this week or next week. No real next steps.
+[00:40:49] Gregg Phillips: By the way, don't forget, don't forget Jim, Jim created one for them as well.
+[00:40:55] John David Phillips: Right. And I've already given this that report. So like,
+[00:41:00] Gregg Phillips: So this would be,
+[00:41:00] John David Phillips: it knows about health catalysts, but like, there's no real next steps yet because it's just that call is gonna happen and then maybe there's next steps.
+[00:41:02] Gregg Phillips: this one would be sort. But it, but it's waiting on him. It's waiting on a meeting between me and
+[00:41:10] mic: inaudible
+[00:41:13] Gregg Phillips: Simeon that's supposed to happen next week. But one of the reasons I'm a little hesitant on the San Diego trip, uh, to meet with Jim and Robin, because of that, that deal is more important to me than almost anything else, because I know Simeon so well that if he gives us a deal to work with that company as a partner or as a, you know, a subcontractor. A contractor or something like that, that could be worth, you know, hands of money. That's a really important deal for us. And I know that Simeon knows that, you know, things have gone a little sour in them, a little desperate. The other thing is, that may be one that was dual-hatted, like work, cover me works with them under a contract. And we We do God Box work. You know, I'm saying,
+[00:42:14] mic: Right.
+[00:42:14] Gregg Phillips: because he's already asked me a couple of times, say, we're working on a deal. I can Mississippi, we're about to bid this thing and I'm hired in this lobbyist. What do you think? You know, and I didn't say anything at the time because I didn't want to get into it. I didn't really have time to do it, but they don't need to hire a lot. I should have said it. You don't need to hire a lot of these. You need to hire me. And then we hire a dub box and voila, we have a new deal with... With this company.
+[00:42:47] mic: Yeah. Yeah.
+[00:42:47] Gregg Phillips: Okay.
+[00:42:50] John David Phillips: All right. That kind of covers
+[00:42:53] Gregg Phillips: So we just need to phase, we just need to create phases or something, whatever the words are, or where that company is in our world.
+[00:43:06] John David Phillips: Yeah, so, um...
+[00:43:10] Gregg Phillips: Like I need to say, hey John David, what phase are we in with Warren Moush?
+[00:43:15] Other speaker: Right.
+[00:43:16] Gregg Phillips: You say, well, there's, you say, well, there's two deals.
+[00:43:18] John David Phillips: Yeah, that's kind of how this is going to be.
+[00:43:19] Gregg Phillips: You know, one, one deal, one deals in phase four, ready for contract. The other is in phase one, because we haven't really kicked it off. The discussion's off yet.
+[00:43:29] John David Phillips: Yeah, I mean, as long as keep feeding this information, that's how it will...
+[00:43:33] Other speaker: That's kind of how it's structured to...
+[00:43:36] Gregg Phillips: And that would be bad ass on the dashboard that you're creating.
+[00:43:40] mic: Yeah.
+[00:43:41] Gregg Phillips: And I can just go look at the dashboard and see where we are. So, okay. And then down below down there and say, what's it waiting on? It's waiting on Greg to have the meeting with Bach. Okay.
+[00:43:53] system: I got that.
+[00:44:02] John David Phillips: Things that needs to... Like, things that's waiting on answers to, I guess, is this New Orleans thing.
+[00:44:11] Gregg Phillips: Yeah, I've been on the phone already today about that. And I'm still waiting on a proof. I got to have an answer from them. I can't just do this on my own and go down there, you know, with Bach and I was going to rest it or something.
+[00:44:24] John David Phillips: It's status of the outreach... status of the outreach to the mayor of New Orleans and government.
+[00:44:24] Gregg Phillips: So, that's on.
+[00:44:30] mic: Is this a new country?
+[00:44:32] system: Yeah.
+[00:44:32] John David Phillips: Uh, still waiting, I guess. Um... Is this demo bill under or in MASH's $400 or $500 thing, or is this free ahead of signing?
+[00:44:47] Gregg Phillips: This is going to be free ahead of signing this sort of a just a good way for us to get some good marketing like videos and materials.
+[00:44:58] Other speaker: Do we name or in MASH can the outreach...
+[00:45:04] Gregg Phillips: I didn't, but I would if this takes even another half a step. The answer is yes.
+[00:45:11] Other speaker: Yeah, it's just following like what I gave it and it's just saying that we would need their written permission.
+[00:45:16] mic: We have that.
+[00:45:18] Gregg Phillips: Yeah, no, the drafting is already on the
+[00:45:19] John David Phillips: That's... they're fully... they're aware... It's just worried that they're not aware that this is happening.
+[00:45:22] system: I'm going to be on the.
+[00:45:25] Gregg Phillips: No, no, they definitely are. And I've communicated with him in the last day about this. He's there. He's got two, two drones that can do the fly. So, we just got to work out a time and get permission if they say yes. I'm about half tempted if they say yes for me to tell Bach to get in a freaking Uber, go over there right now and You can do the fly and don't wait on me.
+[00:45:51] John David Phillips: the or in MASH master consulting agreement still drafting.
+[00:45:55] Gregg Phillips: No, it's good. No, it's good. It's good. It's just waiting on waiting on us to get together and get a start date.
+[00:46:04] mic: Okay.
+[00:46:05] John David Phillips: Do you know what this St.
+[00:46:06] Gregg Phillips: I'm I'm think.
+[00:46:08] John David Phillips: Louis wall well is?
+[00:46:13] system: Yes.
+[00:46:14] Gregg Phillips: Yes. There is a. F3 was constructed to be a faith based organization that that really worked closely with their six big
+[00:46:28] mic: Yeah.
+[00:46:29] Gregg Phillips: faith based groups. And
+[00:46:39] mic: Yeah.
+[00:46:41] Gregg Phillips: they are getting together next Friday. Friday, the whatever the date that is 10 days from now in St. Louis. And when I originally talked to Bach, we were going to do a rollout of this there. That is the reason I want this New Orleans footage. If that rollout happens, whether in person or just over the phone or you know, over a zoom or something, I want to have this New Orleans footage because it will show them that where we have things, we have to capabilities that they none of them have. And that that's the point. That was the point of us being of us wanting to come to St. Louis. But they're a pretty tight group. And so they may not allow us to actually come. But man, if we could get on there and show some really cool dot late light our stuff, late on top of an RGIS framework, then that that would be absolutely golden for our future.
+[00:47:46] mic: Okay.
+[00:47:51] Gregg Phillips: That fall with JD Walker and the United AI people, looks like it's going to happen on Thursday. The equity is we're getting a third of it.
+[00:47:58] mic: Yeah.
+[00:48:01] Gregg Phillips: They're giving us a third of it. And the partner, I don't know who the other partner is, but it's JD Walker and his partner, Chris, or Peanut as he calls him. And then there's a there's another partner in the mix. and I believe it is there the Dean of The law school at Sanford.
+[00:48:29] John David Phillips: is there like, what is there anything they're expecting? Kind of? Is it?
+[00:48:35] Gregg Phillips: But this is kind of a God boxy kind of thing. They're expecting us to be able to help them with some with some of that. Also probably advisors on some of the the tech stuff. They've got a decent tech team that has built this thing. I actually saw it operate.
+[00:48:52] Other speaker: Um, I'm just gonna talk about today's people, um, in the new idea of the U.S. and the South New Galaxy.
+[00:48:53] Gregg Phillips: It's pretty cool. And we might be able to use it and sell it in God box. I mean, outside, they're mostly focused on the legal front. I've got--
+[00:49:06] system: And I think we've got a
+[00:49:08] Gregg Phillips: kind of a couple little AI things that they've done about it.
+[00:49:12] Other speaker: Yeah. Do you have like any like decks or
+[00:49:15] Gregg Phillips: Not really, but close.
+[00:49:24] John David Phillips: right.
+[00:49:25] Other speaker: Well, why you look for stuff like that?
+[00:49:26] Gregg Phillips: Katie Walker. I'm going to send you the couple of things I have. John Devin, you can see it's very AI. So we're going to have to probably talk them off of that AI ledge. But you can see the pricing and what they offer for each of the levels, starter, growth, and enterprise. So I'm going to send you these for inclusion right now. This calls already.
+[00:50:04] system: Hey, could you?
+[00:50:06] Gregg Phillips: There, I'll look for the, you know, that Joe Owen is now in Rome and he's going to be here until, he's going to be there until the 13th.
+[00:50:17] John David Phillips: Yeah, I gave them all that information the other day. Is he said anything to you?
+[00:50:29] Gregg Phillips: Or these,
+[00:50:30] mic: Yeah.
+[00:50:31] Gregg Phillips: he tried to call me last time while I was on the plane, but I'm going to talk to him directly.
+[00:50:36] John David Phillips: give that, I only give that to you. So, the cover me and Rehing proposal on this time set. I'm gonna, like, I just want to say for the record of this thing, I don't know what we're naming it, but like this cover me, Rehing proposal,
+[00:50:57] Other speaker: I guess is unrelated to this greater project. Because that's a, technically that's a cover me internal thing.
+[00:51:07] Gregg Phillips: Yeah, it kind of is, but it's going to have, and he's mostly, he's given us a really good deal
+[00:51:20] John David Phillips: Yeah, I'm just saying that the proposal, it's like, whether cover me accepts that proposal or not, is not something that we need to worry about with this.
+[00:51:20] Gregg Phillips: to show me how this works. I don't think so. I see what you're saying.
+[00:51:33] Other speaker: Like, if that happens, we'll be able to use some of Rehing's stuff for cover me through this, maybe.
+[00:52:01] Gregg Phillips: Shady, I just put the United AI Solutions
+[00:52:11] system: thing
+[00:52:13] Gregg Phillips: into your inbox. I'm sorry, not true. I texted the three things to you. And now I am about to open up their website, I see the URL on there and send that to you for this. As you can see, it's very AI. I'm going to send you the URL link just for the record, okay? So we're gonna own Phillip's Land and Capital will own a third of United AI Solutions.
+[00:53:11] mic: Okay.
+[00:53:15] John David Phillips: ARPI. Where's our contract with them? We need to get it on file.
+[00:53:29] Gregg Phillips: And hang out the ARPI contract. Is that what it's looking for?
+[00:53:35] mic: Yeah. Yeah.
+[00:53:40] John David Phillips: Just mark that as a to do to get done. The vehicle check. And this is all pulling from that document that they sent us.
+[00:53:52] Other speaker: So some of this may not be right for where we're at right now.
+[00:54:02] John David Phillips: It says the vehicle check, the sole source route may only work without a dollar ceiling at DOD.org.
+[00:54:10] Gregg Phillips: Jay, I put the proposal and an email. It has two documents attached to it,
+[00:54:20] John David Phillips: I know, I know, I already have that.
+[00:54:20] Gregg Phillips: the proposal. Okay, all right.
+[00:54:25] John David Phillips: That's already been
+[00:54:31] mic: entered.
+[00:54:31] Gregg Phillips: And I've got the signed agreement in here somewhere. You're looking at my state, Randall.
+[00:54:52] John David Phillips: It's fine, let's just keep going.
+[00:54:57] Other speaker: Because all of these questions are from that proposal.
+[00:55:04] John David Phillips: Like everything it's asking right here is pulled from that proposal. The NHO.
+[00:55:12] Other speaker: 8A sole source route may only work without a dollar ceiling at DOD, not DHS. Inferred needs confirming confirmed.
+[00:55:23] Gregg Phillips: There is a dollar ceiling to it, but it's like 10 times what it's going to be.
+[00:55:33] mic: Okay. BLANK
+[00:55:33] Gregg Phillips: There's $150 million ceiling on it. But our contract is only for like 18 million total.
+[00:55:44] John David Phillips: The award would go to the AA firm, not ARPI,
+[00:55:48] system: Yes, right.
+[00:55:48] John David Phillips: which firm and what's our role.
+[00:55:54] Gregg Phillips: Well, that's not even for us to even worry about. We don't have to worry about it.
+[00:55:58] John David Phillips: The proposal and the program summary contradict each other.
+[00:56:03] Other speaker: All public data versus DHS internal data, budget figures, who cleans that up? We don't need to worry about that.
+[00:56:11] John David Phillips: Yeah, our next concrete step and date.
+[00:56:19] Gregg Phillips: I took one step this morning and part of my meeting with OD and I was to discuss this and to get their buy-in. The next step is that either call or beating that's going to happen tomorrow. If it's a call, you're gonna be on it and me along with Karen Evans and Victoria Barton and the Chief of the Army. We have staff at DHS as well as the deputy DHS, Brian Cavanaugh. And it's going to be to fill them in on the substance of the meeting I had last week with the CIO.
+[00:57:04] John David Phillips: Gotcha.
+[00:57:08] Gregg Phillips: And from there, we ought to be good. They did hire, I found out this morning, they did hire a former congressman who will start in January to be a lobbyist for them for the new Democrat Congress. He was a long time, his name just slipped my mind, I dig on it, a long time congressman, appropriations, committee guy. In the house from Virginia. I'll think of it as saying that I'll get it into the system, but that's gonna be, that's important because what we don't want is we don't want the Democrats saying no, 'cause they're gonna start saying no to a bunch of stuff at DHS. And even though they've already appropriated the money to DHS through 2020-9. In other words, this money already exists in the-- in their appropriation in that reconciliation bill, there will still be a lot of fussing and fighting and we don't want this to get caught up in that fussing fight. So he went ahead and hired a former Democrat congressman from Virginia. And I'll get you in the name, I'm sorry, just let me on.
+[00:58:31] John David Phillips: Okay.
+[00:58:52] Gregg Phillips: All right, well, I think this is great and covered a lot of ground here, Judy.
+[00:58:58] John David Phillips: Yeah. So software contract solutions.
+[00:59:03] Gregg Phillips: Joel has called me, said, I just wrote him and asked him, let's get the doc you sign in place and copy to you and let's have a 10 or 15 minute call and he just called me. So a couple minutes, so I'll get that scheduled for later today.
+[00:59:18] mic: All right.
+[00:59:19] John David Phillips: Sheenlex, so I have,
+[00:59:22] Other speaker: we're working on the agreement.
+[00:59:26] John David Phillips: But should, let's try to get that done, I guess, by the end of this week. Cuz he's ready to do something, it's just, it matter. And he told me today, I didn't really even know what to say, but he told me today he was like,
+[00:59:42] Other speaker: when we do all this, I'm gonna carve out a point for you by talking to me. Because of all your help that you've given us so far, and I'm gonna need help going forward. And he was like, regardless of what every y'all do, equity-wise, together, he was like, I'm gonna carve that out for you.
+[01:00:05] mic: And I was like,
+[01:00:06] Gregg Phillips: Yes, that's good. Just try it.
+[01:00:07] mic: I was like,
+[01:00:07] Gregg Phillips: Thank you for telling me, but that's fine with me. Typically, I would say, yeah, let's put that into GoVox or excuse me, into Phillips Lane and Capital. But in this case, because this is a very personal thing, and he's offering to you that back to you personally, just be sure you keep me aware of these, because these things will happen. It's kind of like the JD Walker thing, I didn't have to tell you that, right? But I'm still gonna put it in Phillips Lane and Capital. You're in a different place than I am. It's a personal deal. So you just have to make the best decision you can and just let me know what you decide to do.
+[01:00:47] system: I'm with you, 100%.
+[01:00:49] John David Phillips: Okay, yeah, I just didn't even really know what to say about it.
+[01:00:54] Other speaker: I was like,
+[01:00:54] Gregg Phillips: A point, by the way, is one percentage point
+[01:00:57] mic: I know.
+[01:00:58] Gregg Phillips: of the equity. Okay.
+[01:01:01] John David Phillips: That's not like a myth, I was just like, he just kind of said it out of nowhere. So, that kind of brings me to the FDA thing. So he found the FDA letter and it's-
+[01:01:18] mic: Yeah.
+[01:01:32] Other speaker: This doesn't necessarily need to be added to the company's profile because I just don't know really what it means yet.
+[01:01:41] Gregg Phillips: All right, just send it to me separately. Let me look at it.
+[01:01:44] John David Phillips: Yeah, I guess we probably need to stop, but anyways, so they need to, yeah, I'll just call you by the server. the FDA-
+[01:01:53] Gregg Phillips: Is there something they need to do?
+[01:01:56] John David Phillips: The FDA letter that he has
+[01:01:59] system: Yeah.
+[01:02:01] John David Phillips: for The company that he was with before Shingal X was formed. And he left this company with his IP,
+[01:02:12] Gregg Phillips: Okay, I understand.
+[01:02:12] John David Phillips: with his IP, he left the company.
+[01:02:17] Gregg Phillips: We need a copy of his IP, then. We need the trade secret designation, whether it's a patent or whatever.
+[01:02:24] John David Phillips: this letter that he currently has
+[01:02:24] Gregg Phillips: We need that. It's for them.
+[01:02:32] John David Phillips: It's basically the same product,
+[01:02:34] Gregg Phillips: But his IP.
+[01:02:37] John David Phillips: it's not the same product.
+[01:02:38] system: Yeah.
+[01:02:38] John David Phillips: it's FDA F10K approved for whatever this other company's name.
+[01:02:44] system: Okay,
+[01:02:46] Gregg Phillips: well, this is definitely a complication. And honestly, it just makes me want to ask for even more equity from him.
+[01:02:58] John David Phillips: Cuz I mean, and that's kind of what I'm I'm gonna do now it's like, cuz I mean,
+[01:03:06] mic: and
+[01:03:06] John David Phillips: it's because they got that and it's fine because they got it wasn't a, I don't know the word for it, but they used a predicated thing.
+[01:03:17] Other speaker: they didn't have the approval for the 510K.
+[01:03:23] John David Phillips: And so like, it's not like they, like they were, they went and got that approval based on another product.
+[01:03:31] Other speaker: So his view of it is we just need to go get that approval based on this product.
+[01:03:42] Gregg Phillips: Okay, all right, this is a little bit bigger lift and it's gonna require some more resources. So, I'm gonna have to, he's gonna have to come up with some cash pretty soon to help here. This is way more than just, you just go do this and then I'll get you through it. This is starting to get heavier.
+[01:04:04] John David Phillips: Right, well, that's kind of how it came up was like, you mentioned this, like he comes in and he's like, we got good news and bad news.
+[01:04:14] Other speaker: And he kind of lays all this out there and then he goes, by the way,
+[01:04:20] John David Phillips: depending on the product, the whole equity thing." I was like, "All
+[01:04:24] system: Yeah.
+[01:04:25] Gregg Phillips: Yeah. I'm with you. All right. Well, we just try to think about it and send it to me.
+[01:04:29] John David Phillips: Which is fine, I mean, I don't care. I'm happy to keep doing it.
+[01:04:32] Other speaker: If that's gonna be the case, I'm happy to keep doing as much work for him as I need to, but like,
+[01:04:40] Gregg Phillips: Right. But this is starting to get into relationships and things like that. And it's one thing to do.
+[01:04:48] system: Yeah.
+[01:04:50] Gregg Phillips: Yeah. All right. Just send it to me. Let me ponder it. And then we'll have a conversation outside of here and then we'll update the agent later in the week.
+[01:05:02] John David Phillips: Yeah, so I think what needs to happen now
+[01:05:11] Gregg Phillips: I need to take this into account and what I ask him for.
+[01:05:15] mic: Maybe,
+[01:05:18] John David Phillips: I guess, I wouldn't,
+[01:05:19] Gregg Phillips: No, definitely.
+[01:05:20] John David Phillips: yeah, but I just wouldn't. I wouldn't bring it up, I guess,
+[01:05:27] Other speaker: in the context where I just said,
+[01:05:27] system: Yeah.
+[01:05:29] Other speaker: I don't know how to bring that up, but like.
+[01:05:33] Gregg Phillips: I'm going to see. I'm going to see.
+[01:05:39] system: OK.
+[01:05:40] Gregg Phillips: All right. What else we got? I'll get all that stuff under my companies done by Friday.
+[01:05:52] Other speaker: Yeah, Greg's companies.
+[01:05:57] Gregg Phillips: I talked a little bit about that.
+[01:06:03] John David Phillips: Yeah, I think this will update based on everything we just kind of talked about, and then it'll just have other questions. But like, this is it, I mean,
+[01:06:11] system: Yeah.
+[01:06:12] John David Phillips: this is longer.
+[01:06:13] Gregg Phillips: Can you reach out? Can you reach out to the Blue Flux guys and ask them where they are and have the elections over? Are they still in the same place or where are they?
+[01:06:23] John David Phillips: Yeah,
+[01:06:24] Gregg Phillips: We need a little bit of an update. I'd like to get one of them on my podcast. Blue
+[01:06:34] mic: Yeah.
+[01:06:36] Gregg Phillips: Flux to talk to them and say, "Hey, Greg's restarting his podcast. It's doing pretty good." And it is. It's doing pretty good. And I think now would be a good time because there's a lot of transition teams reaching out to me, listening to me and watching and having it on Patriot games would be, you know, probably a pretty smart idea. Maybe a maybe a 20 to 30 minute live interview. Not live in person, but over the phone. I mean over soon.
+[01:07:10] John David Phillips: I think either, what are their names?
+[01:07:16] mic: I think-
+[01:07:16] Gregg Phillips: I'd like to have that. I'd like to have that. C. O. O. It's his name. Scott or Steve or something. Yes. Yeah. Something like that. Yeah.
+[01:07:30] John David Phillips: knows his shit.
+[01:07:32] system: Yeah.
+[01:07:32] Gregg Phillips: 100%.
+[01:07:32] John David Phillips: And then I don't think we would get
+[01:07:34] Gregg Phillips: And if they both and if they both want to be on there, that's fine. I don't really love.
+[01:07:40] Other speaker: main guy.
+[01:07:42] John David Phillips: I forget.
+[01:07:42] Gregg Phillips: No, I don't think so. Just tell them just tell them to pick and and you know, we want, you know, we're I'm going to go into some depth. So I'd rather not have, you know, the sales guy, but but this is the idea is to open some eyes in a couple of states where we still have, being in a blood stroke.
+[01:08:05] mic: Yeah.
+[01:08:15] John David Phillips: Yeah, I think in your notes also talk about,
+[01:08:23] Other speaker: I would
+[01:08:25] John David Phillips: give at least a little more context to an automatic discern.
+[01:08:33] Gregg Phillips: Yeah, I'll put on let's let's. Joe and just wrote me and said it fired up, I didn't register again. In Rome. Can you reach out to a revive and just say, hey, they're in Rome and it's not it's not it's not catching.
+[01:08:58] John David Phillips: Yeah, this is the problem though, because like, now
+[01:09:05] Other speaker: I have no contact with this Joe guy. And so, we're gonna be going through, we need to get to you to get to Joe.
+[01:09:17] Gregg Phillips: I can give you Joe's number.
+[01:09:20] Other speaker: Yeah, I get Yeah, that's fine. I just don't, I can't help Joe. And I know you don't want to repeat that Joe number. And so, I don't really know how this works.
+[01:09:42] Gregg Phillips: I guess it's okay to give her a V just number. She wanna give it to us.
+[01:10:12] Other speaker: I would just start with text with like me and you and just tell him what's going on. And just send what Joe said and just send it to both of us so that we're.
+[01:10:32] Gregg Phillips: Yeah, Rick, revive knows Joe. Revive was on a call with me and Joe.
+[01:10:37] John David Phillips: Okay, well then I mean, I'm just saying like, I would just send a text to me and
+[01:10:42] Other speaker: a beat with what's going on and then if he wants me to do something, I'll do whatever he needs. I just don't know what he's gonna ask you.
+[01:10:55] John David Phillips: you're gonna do that stuff
+[01:10:59] mic: for
+[01:10:59] Gregg Phillips: Yes. Yeah.
+[01:10:59] Other speaker: all those other companies and all those other kind of notes. and then
+[01:11:05] John David Phillips: I think this is a good, like,
+[01:11:06] Gregg Phillips: Again, would you would you get it to send me a list of what I need to do?
+[01:11:13] Other speaker: Yeah, yeah. I'm gonna have to look at all this whole call and then I think we've done a pretty decent job of like, standing where you're gonna be. Uh, and then have all had a produced like a call schedule or agenda for us to talk about what to do And then on like Fridays or whenever we can schedule. We get out like a weekly review call that we deliver everything in depth.
+[01:12:07] Gregg Phillips: Yeah, that sounds good. And Joel said he just sent me the contract, the document.
+[01:12:20] system: So I will.

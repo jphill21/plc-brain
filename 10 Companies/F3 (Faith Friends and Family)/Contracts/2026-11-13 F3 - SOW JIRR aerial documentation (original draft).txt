@@ -1,0 +1,63 @@
+BLUF: Below is a draft scope of work for the aerial documentation, for your review before anything goes to Paul. It's built around what we can deliver this week and leaves room for whatever sites Paul designates. Please adjust it as you see fit, or let me know what to change, and I'll update it once Paul's site locations come in. The ground-level trench scan is listed as a follow-on option, since we don't have that equipment with us on this trip.
+
+Aerial Site Documentation: JIRR Drainage and Sewer Sites, New Orleans
+Scope of Work
+
+Purpose:
+
+Provide current aerial documentation of high-priority Joint Infrastructure Recovery Roads (JIRR) drainage and sewer sites selected by the City, and demonstrate a rapid aerial intelligence capability for disaster response and recovery. F3 offers this at no cost to the City.
+
+OrrenMashk Group, Inc., a Veteran-led firm, will conduct the flights on behalf of F3.
+
+Sites:
+
+Up to three sites designated by the City, each covering an intersection and up to about two city blocks of active work.
+
+Schedule:
+
+Site walk before flight day to select launch and landing areas and confirm hazards.
+
+Flights Friday, November 13, in a morning to early afternoon window of about 0800CST to 1400CST, weather permitting.
+
+Work at each site:
+
+Confirm FAA airspace authorization for each location.
+
+Fly an overhead mapping flight to produce a current orthomosaic, a high-resolution map image of the site.
+
+Capture angled photos and short video of active work, closures, and surface conditions.
+
+Deliverables:
+
+Within 24 hours: an orthomosaic and an organized photo set for each site.
+
+Within 72 hours: a short observation summary for each site, and an aerial 3D model of one site where feasible.
+
+All products delivered to the through F3's ArcGIS Online, viewable on desktop and phone.
+
+Follow-on options (on request)
+Ground-level 3D scanning of open excavations with RTK-positioned terrestrial capture. This records exact pipe and structure locations before backfill, for later as-built reference and augmented-reality viewing.
+
+Repeat flights over the same sites to track construction progress over time.
+
+Requested from the City:
+
+Site locations (intersections or addresses) and the extent of each.
+
+A site contact (contractor or Public Works) for each location.
+
+Confirmation that crews will be active on flight day.
+
+Any notice requirements (NOPD, residents) or permits.
+
+Designated recipients for the products.
+
+Limits:
+
+Visual observation only. Not an engineering inspection, survey-grade product, or FEMA compliance determination.
+
+The Remote Pilot in Command has final go or no-go authority and may delay or stop any flight for safety.
+
+All imagery is treated as City information.
+
+No public release without City approval.

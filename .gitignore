@@ -1,0 +1,8 @@
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+.claude/settings.local.json
+.claude/tools/docsync/node_modules/
+.claude/tools/docsync/state.json
+*.har
+.DS_Store

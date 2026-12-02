@@ -1,0 +1,199 @@
+F3 Marketplace & Partnership Strategy
+2026-11-25T16:28:17.383Z to 2026-11-25T17:00:47.449Z (UTC)
+Speakers: {'SPK-arbz6fhmhav': 'John David Phillips', 'SPK-c3gkwl17qpf': 'Speaker 1', 'SPK-2dpi33351ic': 'Speaker 2', '?': 'Unattributed'}
+
+[10:28:19] John David Phillips: And maybe the third week of December before Christmas. I didn't know that Christmas is on this year. Friday. It's Friday. So maybe the week before that, that maybe we go for those two and a half weeks or something like that.
+
+[10:28:31] Speaker 1: We're gonna, look,
+
+[10:28:33] John David Phillips: that F3 and all of the components of this that we've been wanting to build are really coming together. So we're gonna have a comms component, which is, it's just kind of fully loaded with a whole bunch of stuff ranging from a radio system Thank you. how we communicate with people there in storms. We've got a new thing we're putting out today about that. And we're gonna have a lot of sort of comms related stuff, even like the newsletter, basic things.
+
+[10:29:03] Speaker 1: But
+
+[10:29:04] John David Phillips: second thing we're gonna do is we're creating an academy. And so this is something we'll want to invite you guys into. We're going to need to add that to the deal that we're about to sign with you. And so we'll add an academy where you guys, if you want to, can come in and do some even light training
+
+[10:29:28] Speaker 1: Here's how we do this, here's what we do and you know,
+
+[10:29:28] John David Phillips: however you want to do it. I mean, it's gonna be open to our partners to use as they see fit. So we're gonna have a bunch of training, but it's gonna be open.
+
+[10:29:46] Speaker 1: Hang on, let's say, Jay, that's around here with us, go, give it to John. Here -.
+
+[10:29:50] John David Phillips: Okay, sorry. And so we're gonna have the Academy, Croms, the Academy. We're going to have the Intel component, which is, I think I told you we're building a new LLM. In fact, it's launching in about an hour. And so I'll get you logged into that, you'll be able to use that. Think of it as chat GPT for all things disaster. Every single state, every single state, state is loaded in there. All of the rules, all of FEMA's library, all of FEMA's APIs, everything is in this thing. We also have it connected on the outside. If you can't find what it's looking for, we have it connected on the outside to a couple of the big LLMs. But anyway, it's coming in a very valuable tool and it's going to learn and grow with us and all of our partners. So you're gonna have access to that here in a couple hours. and then the final piece is the marketplace. And the marketplace is going to be, it's gonna have, for things as simple as families, we're gonna be, we're gonna, we have, we're about to do a deal with a company that makes, like the Jackery generators and that kind of stuff. And we'll eventually have a branded assembly. So we'll have those kinds of things. But the more important component of the marketplace is linking you, the service providers to needs. So, let's say, I know I always use Oxford, Mississippi as my home. example and that's because they were the first ones to do a deal with this. So let's say that Oxford has another ice storm this coming January, but they didn't have was access to to drums and they didn't so they couldn't really determine what they needed to do whether it be debris cleanup or anything else which brings me to my final piece. Debris is going to be giant for you but and people people needing to know what's going on with debris we are also building some algorithms one of which we just I just approved this morning that's going to help the states get money faster and communities get money faster from being on debris so it's a really cool formula that we've spent I've spent close to a year developing and I've heard that this morning too but in the marketplace the way that would look is you say Oxford, Mississippi needs help you guys get up you guys get over there you have someone over there whatever that knows what you know knows what plan is how we're going to do the debris scoring and then we build the fly model based on Debris and that conceptually the idea right and You're going they're going to be able to buy Even if we are not involved at all All and all we are is just a matchmaker. That's what the marketplace is going to be It's going to be matching you our partners our private sector partners to the needs of the community of the counties of the state whatever And so you're going to not only have the work you get through us, but you'll also be part of the marketplace Yeah, very exciting and it took me a while to kind of get here and get my brain. Okay, how do I organize all this crap? You know what I made by you know the comms that was pretty simple But then I got the Intel side which is you know, a lot more complex. And, you know, that's where we've got the origin. By the way, we need to get from this buck, we get and they created this voice. before RGIS. Okay. So, but we're going to give you one of our creators licenses, those are one of the expensive ones, so that you'll be able to use it later in the train. You've got access through RGIS and you'll have access to all of their training. So, anything that you need, you'll have access to it, including them through 3JD and through us.
+
+[10:34:01] Speaker 1: So,
+
+[10:34:04] John David Phillips: again, Coms, Intel, which is range. Everything ranging from your work to satellite work, we buy RGIS, film, whatever it is that we've got is all going into that Intel place. I'm going to go back and pick up one thing on Coms in just a minute. But I can't remember the name of it. Anyway, I'll come back to that. And then the Academy, which is a really cool learning management system. It's one of the best learning man. I've been doing online. We've done it around the world and we really know how to do this, but we partnered with a group called Absorb AI. So, in other words, if you want to have your own branded training session where you train people for money or whatever, you can use our LMS for that. So, Okay.
+
+[10:35:05] Speaker 2: So, see you.
+
+[10:35:07] John David Phillips: You're going to have your own space there. Then of course, the marketplace. One other thing that we're creating inside the comms component, but it really laces in all the different pieces, but it was most naturally fitting comms is something that we're kind of loosely calling common ground right now. One of the things that we want F3 to be is to be that convener, be able to bring people together. And as I've been saying all along, I want it to be with tech, with other things. What common ground is, think of it as common ground as being sort of a sandbox where everybody, like you're wanting to do a deal with us, with FEMA, with Oxford, Mississippi, and with the region. How would you actually do that deal? And so the idea would be then we put a couple of what creators licenses into the common ground. Think of it just like a sandbox would and that everybody's using the same software, the same everything to build, if you want to, to build something new, to show them something you're worth. to show them, to create an agent or do whatever and do it all and we'll have, we're trying to partner with Anthropic right now, I've talked to them yesterday, and we're trying to get different, the different partners to throw things in, throw tokens in, throw software in, throw licenses in, into it so that everybody in the common ground is operating off of the same, same, software, the same version, the same everything. And yeah, we were going to do this when I was at FEMA right before I left, and they may have gone ahead and done, I haven't even talked to them about it yet, but I know they're in favor of it. The problem they've got is, once you're behind their firewall, you, you know, basically cuts all the private sector out. And so that's why I wanted to do this, is to open that door. But what we're going to do to kind of make, to solve that problem is Cloudflare has a, has a fed ramp tunnel that goes that where you can connect an agency with a sandbox or with an outside group. So we're, so we, Cloudflare's going to come in and donate this, this, this cloud, this FedRAMP tunnel so that we get past all that, we can't talk to this or the systems can't talk. So anyway, that's F3, that's what we're going to do. Your stuff, I'm a little behind, I've opened it up, I've looked at it by the way, the fly, especially the second one was awesome. Great. You get a great job on that. And we're going to be, we're going to be using some of that stuff with your permission, of course, using that as some examples of how to do things. So we're going to How the package is. Yeah, you.
+
+[10:38:42] Speaker 1: That guy is, he's, he's over the top when he comes in, his, his, his company's called nine line aerial media and he says something like, nobody waits on nine line and it's almost like a slow down because he gets things done so fast. Um, he really is a go-getter.
+
+[10:38:59] Unattributed: So.
+
+[10:38:59] John David Phillips: That's awesome. We'd love to, we'd love to sign him up as a partner and get him into the marketplace. And even if we don't do any work directly together, I'd still like to have those kind of people, whether it's under you or near you in the marketplace. Um, you know, I think, I think, you know, being kind of in that Intel section, we'll be able to refer back to them. We're gonna bring them in through the comms. to introduce them to everybody, do podcasts, do all the kind of stuff. So it's really going to be sort of a self-contained-- for you and them, like almost a business development kind of an approach, you know, where you're gonna be as a partner, you're gonna be selling to our partners, if that makes sense. The only other thing I can think of is you mentioned to me when we were in New Orleans, and I'm sorry I don't remember any detail on this, that you might have some guys that have some-- I can't remember what the software was, maybe do some augmented reality stuff around your fly.
+
+[10:40:05] Speaker 2: Did I make that up?
+
+[10:40:14] Speaker 1: No, it's not.
+
+[10:40:33] John David Phillips: Wow.
+
+[10:40:54] Speaker 2: Yes.
+
+[10:40:57] John David Phillips: Man, could you-- I don't know when we can-- where is he located, physically?
+
+[10:41:04] Speaker 1: Okay.
+
+[10:41:18] Unattributed: Yeah. Yeah. Yeah. Yeah.
+
+[10:41:18] Speaker 1: Yeah. Well,
+
+[10:41:20] John David Phillips: listen, if we can do that, unfortunately, I'm going to be out of the country for about a week from Saturday to Saturday, working on a geo project out of the country, which there's a whole other topic that I'm not going to bring up just now, but the door has been open to the State Department to do all of the things that we're talking about now, except overseas and the State Department would pay for it. So our market, but one of the buyers from the marketplace, if you will, is going to be the United States Department of State. Yeah. Very cool.
+
+[10:41:59] Speaker 1: Anyway, that's a whole other topic. I don't want to, but
+
+[10:42:03] John David Phillips: if we could get, J.G., I don't know what your availability is, but if he could get down to New Orleans and you could meet him down there and kind of do what I did, just kind of hang out with them and get that done, that would be awesome. Next week, if you could.
+
+[10:42:18] Speaker 1: Well, I'm not sure if I can, I'll circle back to Brian, but he's the type that's like, I'll get down there on the weekends is better for him. He said he could do it Friday to Sunday.
+
+[10:42:32] Unattributed: Okay.
+
+[10:42:32] John David Phillips: Well, man, if we're just doing those two zones that we did, he can do that pretty quick, right?
+
+[10:42:39] Speaker 2: Oh, you know, certainly. It's absolutely, I mean, what's going to happen is...
+
+[10:43:11] John David Phillips: Well, I don't know when or if we could get that done, but the faster we could get that done, the better off we are. I just feel really strongly, then we take that and we get you guys on a podcast and show the video while we do sort of almost a reaction video to it. And then that becomes part of the marketplace. Your videos become part of the marketplace. And that again, that way it's not just us. Us using you as a paid partner, but us, you guys being able to get those deals directly without us in the way.
+
+[10:44:04] Speaker 1: Okay, cool.
+
+[10:44:05] John David Phillips: But that's about it. I just wanted to kind of let you know that since I saw you, a lot of this stuff has kind of come together. As I said, the LLM is going to be released at then, so about an hour away. I'm excited about that. We've been testing the crap out of it, and it's very cool. It doesn't have a lot of aerial stuff in it yet, but the more you can turn me To tune us into, we can get it all loaded up and so that it's more giving you more than it's currently going to give you, but just tell us what you mean and we'll get it loaded
+
+[10:44:47] Unattributed: in.
+
+[10:44:47] John David Phillips: But we've got, right now it is the best tool of its kind. I don't know anything else like this out there. We've got templates for submission for grants and everything else. So somebody-- Think about it this way, when they're doing a resilience grant for flooding, for example, and one of the big things they have to do is, is, Let me, let me work. And, and not only are we going to have the templates in there, but again, we're going to, if they type into the thing, hey, we want to make a flood grant, a grant app from some city or whatever in Wisconsin, then not only will they get, when they type it in, they'll get all of the information in there. They'll get a sample application. But they're also going to get, and here's the partners that, that can do the aerial work. Here's the partner that can do the construction work, et cetera, et cetera. So we're going to have all of that coming together. And, and so a city or a town or a county or a state will be able to do these grant applications on the fly with everything included. Well, it's going to grow and it's going to learn and we just we're thrilled to have you, you know, on board. We've got to get our paperwork in order. We're working on that and finish that yet. I've got a couple more things that the lawyers wanted done on it. So it's going to add a paragraph or two about shared ownership of like if we if we fly with you, we would the way we're kind of looking at it is we need to be able to pay you for it. what we need to. at least Cologne part of it. And if we don't pay for it, and all we are is that this is what brought up the whole intermediary thing. If we're not, then we designate it as a non-partner deal or whatever you call it. And so that would just be between you and them and we have nothing to do with it. We have no ownership, we have no nothing. Does that make sense?
+
+[10:47:05] Speaker 2: It - does. I would be more partial to just saying that you have no ownership of it,
+
+[10:47:05] Unattributed: However,
+
+[10:47:19] John David Phillips: however the lawyers want to... Yeah -, I've got it in my inbox, but be honest with you, we've been so busy on all this stuff this week. I just haven't even had a chance to look at it. Listen, I'm 100% in favor of this. I think John David and I have a different space for sure, but setting up these local systems for both radio and extensions and Wi-Fi and stuff like that. But this kind of... I just know based on my work in North Carolina, that Being able to just walk in with a One of the little tiny SpaceX deals is... It's great, right? It's super helpful. But what you're talking about is game changing in a disaster environment.
+
+[10:48:52] Unattributed: Yeah.
+
+[10:48:52] John David Phillips: Game changing. Matter of fact, Blackboard, we grabbed my phone while we were talking, I'm going to send you what we're sending out today on this topic. Because what we're doing is we created a thing so that churches could give it to their community on what to do from a comms perspective after a storm. And when you see it, think about what we're talking about here. Absolutely, yes. And again, now I'm about to send you something. G&J Day here. Yeah, this is hot off the press, so it hasn't even been edited yet. But imagine what you're talking about now in this context. So what we're saying is, look, when you can't send a text, here's how you do it. When you can't talk, you can't hear each other's voices. Here's how you do it. it. Here's how a whole house might stay connected. Here's a phone just for emergencies. And then we've got it. They have a call drop, text this to someone. Here's how you do it. So this is a very simple thing that people don't think about ever until everything goes down. Until the mess goes down and they're already in the suit but they don't know what to do. So now take this and think about, take what you just described.
+
+[10:50:44] Speaker 1: Think about dropping that in and that's our final piece. Right? I like it. There's just a quick glance over it.
+
+[10:50:49] Speaker 2: What do you think about? I believe that the churches
+
+[10:51:03] Speaker 1: would have these hardware only $50 each.
+
+[10:51:03] Speaker 2: And essentially you can send text messages.
+
+[10:51:05] Speaker 1: And then you can send it to someone.
+
+[10:51:05] Speaker 2: And then you can take the phone and then you can send it to someone.
+
+[10:51:06] John David Phillips: Yes, that's exactly what we need to do, Buck. And again, now going back to the marketplace idea. And think about, look at it this way. If we were going to market, there's 367,000 Christian churches in America. And I can't remember how many. There's something far less. I think there's 20,000 synagogues. And you can't remember what the numbers are.
+
+[10:51:31] Speaker 1: But.
+
+[10:51:32] John David Phillips: Imagine, especially in FEMA region, four and FEMA region, 10. Or six, excuse me, four and six hurricane space. Imagine taking what you're talking about.
+
+[10:51:50] Speaker 1: And in essence,
+
+[10:51:54] John David Phillips: because we're already, it will all be paid for by donors in essence. It's all we're saying is here, here you go. And then we create an installation package that, you know, we either train them how to do it. John Davidson's called countless of these devices all over the place, all over the Midwest and even down into the South. There's all different kinds. There's a way to do it, but I'm 100% for this.
+
+[10:52:26] Speaker 2: That's what I said before.
+
+[10:52:26] John David Phillips: Jamie, do you know about something? Have you seen the spectacle?
+
+[10:52:29] Speaker 1: I haven't seen. this specific name.
+
+[10:52:33] John David Phillips: But what brand are you?
+
+[10:53:49] Speaker 2: You're not going to be making phone calls. I think there's likely some technology
+
+[10:53:51] Speaker 1: around today, some voice messages where you send a voice message, but mainly things like almost like a changer or very, very low data amount
+
+[10:54:18] Unattributed: inside.
+
+[10:54:18] Speaker 1: But the best way I think is just to send you the proper-- to send this video of this property described as a setup of what you can do. And he also made recommendations for the What a...
+
+[10:54:19] John David Phillips: We're looking at meshcore.io. We're just looking at the notes, the repeater notes, I guess is what we're talking about. So is that what you're thinking?
+
+[10:54:27] Speaker 1: Yes, it's definitely ranked within the line of that. Now I'm not sure about meshcore.io.
+
+[10:54:27] Speaker 2: I have research into that.
+
+[10:54:41] Speaker 1: But I can just send you this YouTuber. And you know, my business partner,
+
+[10:54:42] Unattributed: he's very familiar with it. I was at a, is it dude tested? Is it dude tested?
+
+[10:54:55] Speaker 1: Dude tested, so it's a, here we go, second.
+
+[10:54:59] Unattributed: I can-- No, right, I just saw a dude that popped up on it. Yeah, Another question that we frequently get asked at the Wivvaneer hub is what is the
+
+[10:55:11] Speaker 1: Sorry. If we could get you guys working on this, and,
+
+[10:55:17] John David Phillips: Jay, I could kind of get you to sort of own this inside of the Intel space where Buc is going to operate and RGIS is going to operate.
+
+[10:55:25] Speaker 1: I
+
+[10:55:27] John David Phillips: mean, Buc, we've literally installed, I think we have a, I don't know how many hundreds have been installed. Yeah, I mean, hundreds and hundreds of instants.
+
+[10:55:38] Speaker 1: This would be different, but it's in the same world.
+
+[10:55:41] John David Phillips: I guess, and it would be hard for,
+
+[10:55:44] Speaker 1: I guess, to pick it up. gear, and also, he's actually kind of a neat YouTuber to watch anyway. He does get to play with a lot of that, and so it's the end of the world, you know, situation. It's awesome. Yeah, he might be somebody to go to the podcast.
+
+[10:56:16] John David Phillips: Yeah, no kidding, yeah.
+
+[10:56:41] Speaker 2: radio chatter Yeah, this is a really cool idea.
+
+[10:57:22] Speaker 1: Okay, yeah, yeah, for sure.
+
+[10:57:24] Speaker 2: Yeah, I'll start diving into this guy's stuff. On his website, it's got all of his
+
+[10:57:32] John David Phillips: truck builds.
+
+[10:57:32] Speaker 2: For his last one, a defense truck.
+
+[10:58:19] John David Phillips: I know what this is not related to what we're talking about, but only likely. I know the guy that runs innovations for T-Mobile, or emergency innovations for T-Mobile. They have some, I was just thinking about looking at one of the trucks that they had here, just like T-Mobile. But they They have one of the trucks that they had here, have all kinds of cool stuff, and they just give the ideas away. They just develop them and then give them away. I should introduce the two of you guys to the T-Mobile team.
+
+[10:58:51] Speaker 1: That'd be cool.
+
+[10:58:54] John David Phillips: Yeah, yeah, yeah. That's how I went to it. We were showing our Cloak devices at an event where both Verizon and T-Mobile that's how I met those guys.
+
+[10:59:12] Speaker 1: Actually the goal of what I believe that we would need to be able to process on site
+
+[10:59:19] Speaker 2: and to disseminate both sites.
+
+[10:59:21] Speaker 1: So if we have a mobile command center or a vehicle that we can pull with the trailer that actually has counter-urus devices on it so we can
+
+[10:59:48] Speaker 2: do that. So I think that it's
+
+[10:59:57] Speaker 1: a great way to do that. And I think that's a great way to do that. I think that's a great way to do that. And I think that's the ultimate goal of mine would
+
+[10:59:59] Speaker 2: be to have that equipment and to be able to to fit right into the void and to do those operations where nobody else
+
+[11:00:06] Speaker 1: Yeah, agreed.
+
+[11:00:09] John David Phillips: All right, this is good stuff here about. That's great. Thank you so much. Yeah, thank you man.
+
+[11:00:15] Speaker 2: Thank you for updating me.
+
+[11:00:18] Speaker 1: You both have a happy Thanksgiving.
+
+[11:00:20] John David Phillips: Thank you, bro.
+
+[11:00:21] Speaker 1: No, I really appreciate you and everything you do and let me know if I can be helpful with you. And then we'll have a touch point soon, JD, on the intention and let you know what price availability might look like and see if it syncs up with you.
+
+[11:00:34] John David Phillips: That's it. That's fabulous. Thank you. appreciate you guys.
+
+[11:00:38] Speaker 2: Thanks so much. Take care. Bye. See you. Bye.
+
+[11:00:45] John David Phillips: Okay. That mesh thing is pretty cool.
